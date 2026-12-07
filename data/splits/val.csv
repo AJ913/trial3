@@ -1,0 +1,2101 @@
+id,text,queue
+B77-00006,When did you send me my new card?,CARDS
+B77-00008,What do I do if I still have not received my new card?,CARDS
+B77-00013,Can you track my card for me?,CARDS
+B77-00014,Is there a way to track the delivery of my card?,CARDS
+B77-00022,What is the status of my card's delivery?,CARDS
+B77-00024,My card isn't here yet.,CARDS
+B77-00034,My new card hasn't came in.,CARDS
+B77-00037,How long does it take for a new card to ship?,CARDS
+B77-00043,I ordered my card but it hasn't been delivered yet,CARDS
+B77-00044,Am I able to track the card that was just sent to me?,CARDS
+B77-00054,why hasnt my card come in yet?,CARDS
+B77-00061,Was there a way for me to get tracking for that?,CARDS
+B77-00082,"I've been waiting a while for my card, is there a way to know when it will arrive?",CARDS
+B77-00090,Is there a way to track my card?,CARDS
+B77-00093,What do I need to do to get my new card which I have requested 2 weeks ago?,CARDS
+B77-00100,Is there a tracking number for the card?,CARDS
+B77-00101,can you share card tracking number?,CARDS
+B77-00110,When will my new card be delivered?,CARDS
+B77-00115,I still haven't gotten my new card.  When will it get here?,CARDS
+B77-00117,How do I track the card you sent to me?,CARDS
+B77-00124,Why hasn't my card arrived yet?,CARDS
+B77-00137,Where is the tracking number for the card?,CARDS
+B77-00144,"I was supposed to receive my new card by now, but it hasn't came in.",CARDS
+B77-00145,Is a tracking number available for the card that was just sent?,CARDS
+B77-00146,Why haven't I gotten my new card?,CARDS
+B77-00154,My card has been found. Is there any way for me to put it back into the app?,CARDS
+B77-00165,I found my old card. Can I link it back into the app?,CARDS
+B77-00169,How do I link one of your card that I already have?,CARDS
+B77-00172,Can I add a card that I just found (again) to the app?,CARDS
+B77-00179,How do I link an existing card?,CARDS
+B77-00183,Can you please reactivate my card?,CARDS
+B77-00185,I want my card I just received to show up in the app. How do I do that?,CARDS
+B77-00186,"I received my card, how do I get it to show in the app?",CARDS
+B77-00189,"I want to reactivate my card, I thought I had lost it but found it again this morning.",CARDS
+B77-00202,"I got a new card, how do I link it?",CARDS
+B77-00204,How do i go about linking a new card?,CARDS
+B77-00205,how do i get the card linked,CARDS
+B77-00209,"Now that I have my card, how do I connect it to the app?",CARDS
+B77-00210,How do I add the card I just received to show up in the app?,CARDS
+B77-00213,Can I add a card to back into the app?,CARDS
+B77-00215,What is the process to link the new card?,CARDS
+B77-00216,"I found my card, am I able to put it back into the app?",CARDS
+B77-00218,Where can I link a new card?,CARDS
+B77-00221,"I've obtained the card, how do I enable it on the app?",CARDS
+B77-00224,"In the app, how can I make it show the new card that arrived?",CARDS
+B77-00227,"I want to link to my card card with you, how?",CARDS
+B77-00232,"Hey, I have my card, how do I get it to show in the app?",CARDS
+B77-00233,Where in the app do I go to make my new card show up?,CARDS
+B77-00239,You sent me a card and now I want to link it.,CARDS
+B77-00242,What if I want to add a card I already have to the app?,CARDS
+B77-00245,Is there a way to link cards if I have one of yours?,CARDS
+B77-00250,"Card has been received, how will it show up on the app?",CARDS
+B77-00253,Is it possible to link a new card?,CARDS
+B77-00256,can I link a card of yours I already have?,CARDS
+B77-00261,I need some help linking my new card.,CARDS
+B77-00266,How do I reactivate my card?,CARDS
+B77-00271,Can you tell me how to get my card on the app?,CARDS
+B77-00278,How do I activate and link my new card?,CARDS
+B77-00288,What do I do if I already had a card with you guys?,CARDS
+B77-00295,Do you know the rate of exchange?,CHARGES
+B77-00301,"If I need to cash foreign transfers, how does that work?",CHARGES
+B77-00306,Where can I find your exchange rates?,CHARGES
+B77-00308,I need to know what your exchange rates are.,CHARGES
+B77-00314,I need to know what foreign exchange rate I can get.,CHARGES
+B77-00315,What are the current exchange rates?,CHARGES
+B77-00319,How do you determine your exchange rates?,CHARGES
+B77-00320,How do the foreign exchange rates work?,CHARGES
+B77-00328,What are Interbanks current exchange rates?,CHARGES
+B77-00329,from where are coming your exchange rates?,CHARGES
+B77-00338,What are your exchange rates calculated from?,CHARGES
+B77-00349,Is there an exchange rate?,CHARGES
+B77-00350,How does the exchange rate work?,CHARGES
+B77-00359,What exchange rates do you use?,CHARGES
+B77-00377,How much are the rates of exchange?,CHARGES
+B77-00388,Does this app have the same exchange rate as third parties?,CHARGES
+B77-00399,What exchange rate is it?,CHARGES
+B77-00402,Where do you get those exchange rates?,CHARGES
+B77-00404,What foreign exchange rate will I get?,CHARGES
+B77-00418,The exchange rate was incorrect for an item I bought.,CHARGES
+B77-00426,Why was the exchange rate so wrong when I bought something!,CHARGES
+B77-00427,My exchange rate was wrong for an Item I bought!,CHARGES
+B77-00430,I purchased something overseas and the incorrect exchange rate was applied.,CHARGES
+B77-00431,The exchange rate is incorrect for my payment.,CHARGES
+B77-00432,The item i bought exchanged rate was incorrect.,CHARGES
+B77-00434,I bought something in another country but the exchange rate is wrong,CHARGES
+B77-00436,Exchange rate for my card payment is wrong,CHARGES
+B77-00444,This exchange rate on my purchase is wrong.,CHARGES
+B77-00460,I purchased something abroad and the incorrect exchange rate was applied.,CHARGES
+B77-00464,The currency exchange for my purchase in foreign currency is incorrect.,CHARGES
+B77-00478,It seems that something went wrong with my exchange. I changed Russian Ruble into UK pounds but have been charged entirely too much!,CHARGES
+B77-00484,It seems that the rate I got is incorrect.,CHARGES
+B77-00486,Was I charged more than I should of been for a currency exchange?,CHARGES
+B77-00493,I noticed an extra charge on the purchase that I made last Saturday on my account. Can you see if I received the correct exchange rate?,CHARGES
+B77-00505,The wrong exchange rate was used when I purchased an item.,CHARGES
+B77-00509,I think the rate that was applied to my purchase using foreign currency is wrong. Help!,CHARGES
+B77-00510,Why was my exchange rate a different amount than usual?,CHARGES
+B77-00516,The exchange rate for my payment last Saturday must be wrong because I was charged extra.,CHARGES
+B77-00520,"I changed the currency, but why is it costing more?",CHARGES
+B77-00525,I made a purchase and was charged at the wrong foreign exchange rate.,CHARGES
+B77-00528,Your foreign exchange rate is wrong.,CHARGES
+B77-00531,I bought an item at the wrong exchange rate.,CHARGES
+B77-00536,The exchange rate used on your app is really bad. I'm considering closing my account because of it.,CHARGES
+B77-00546,I am being charged the wrong amount on my card.,CHARGES
+B77-00549,My payment had a wrong exchange rate.,CHARGES
+B77-00553,Why is the exchange rate on my card payment different than I expected?,CHARGES
+B77-00554,My rate of exchange was wrong.,CHARGES
+B77-00555,I recently bought something in foreign currency and I am unsure of the exchange rate. Is this rate applied correctly?,CHARGES
+B77-00560,"Last Saturday, I made a payment and the exchange rate was wrong.  I was charged too much.",CHARGES
+B77-00562,I purchased an item and the exchange rate was wrong,CHARGES
+B77-00567,"Hello, I believe there has been a mistake made on the exchange rate for my card. Could you please check the official interbank exchange rate for me?",CHARGES
+B77-00588,Is there a reason why there is an extra £1 charge on my account?,CHARGES
+B77-00592,€1 was in my statement as an extra fee.,CHARGES
+B77-00601,I see I was charged $1 for a transaction.,CHARGES
+B77-00620,I got billed an extra pound!,CHARGES
+B77-00621,Why do I see an extra fee on my statement?,CHARGES
+B77-00625,"I looked at my statement, and there is a charge for 1£ that I don't recognize.  Why is it on there?",CHARGES
+B77-00627,What is the extra fee on my statement?,CHARGES
+B77-00637,Why does my statement show a $1 charge on my account?,CHARGES
+B77-00653,What am I being charged an extra pound when I haven't bought something worth that much?,CHARGES
+B77-00655,Do you also have this extra fee on your statement?,CHARGES
+B77-00662,What is the fee on my statement for?,CHARGES
+B77-00663,"Hello, there seems to be a billing mistake associated with my account.  My app was charged $1 more than it should have.  Could you please explain why this may have happened?",CHARGES
+B77-00666,What is this $1 charge on my account?,CHARGES
+B77-00668,Why did a transaction I made charge me $1?,CHARGES
+B77-00679,"There is an extra charge on my account I didn't authorise, it's just £1, what is it?",CHARGES
+B77-00681,"I see an extra $1  charge on my statement, why is this?",CHARGES
+B77-00691,Why was I charged an additional $1?,CHARGES
+B77-00703,"I checked my statement and saw a charge of one pound, where is this charge coming from?",CHARGES
+B77-00712,Is the 1 pound charge going to be reimbursed on my card?,CHARGES
+B77-00715,Why would there be an extra charge on my app?,CHARGES
+B77-00716,There is a charge for 1£ on my statement.  I do not think that I bought anything that costed 1£.  What is going on?,CHARGES
+B77-00722,Where did the  €1 fee in my statement come from,CHARGES
+B77-00724,I had to pay one pound more than the set price!,CHARGES
+B77-00725,My statement is showing an extra £1 charge and I am unsure why. Is there an explanation for this?,CHARGES
+B77-00726,Do I have a $1 extra fee on the statement?,CHARGES
+B77-00741,I tried to get cash out of the ATM but it is taking too long,CASH
+B77-00742,Why is the cash withdrawal under pending?,CASH
+B77-00748,My account shows up as pending after I received cash from the ATM earlier.  How can this be still pending? I've got the cash already.,CASH
+B77-00764,Why hasn't my withdrawal shown on my statement?,CASH
+B77-00781,How are cash withdrawals pending?,CASH
+B77-00782,"I went to an ATM to get cash, but the app says the withdrawal is still pending. How is that possible when I already have the cash with me?",CASH
+B77-00789,The machine didn't work earlier when I went to get money out and now my account says transaction in progress.Why?,CASH
+B77-00794,I tried to get some money but the machine was not working .The transaction still seems in progress! Can you please check what's going on.I don't want to be charged for money that I did not received.,CASH
+B77-00802,How long does it typically take for a pending ATM withdrawal to clear?,CASH
+B77-00803,My cash withdrawal shows as pending still.,CASH
+B77-00807,Looking at my account I've noticed a charge that appears to still be in progress. I had attempted to get money out of the machine earlier but the machine seemed to have been broken. I never received my money so will you please look into this for me? I don't want to be charged for money I never actually received.,CASH
+B77-00812,What does it mean when a cash withdrawal is pending?,CASH
+B77-00814,Why is my withdrawl to cash still pending?,CASH
+B77-00815,Why is the pending status on my cash withdrawal taking so long?,CASH
+B77-00822,How long until I see a cash withdrawal?,CASH
+B77-00825,What does it mean if my cash withdrawal is pending?,CASH
+B77-00835,How is my ATM deposit not available yet?,CASH
+B77-00840,"my cash withdrawal is pending, why?",CASH
+B77-00853,"My withdrawal is pending, why?",CASH
+B77-00855,"I have a cash withdrawal that says it's pending, why?",CASH
+B77-00861,"I tried to withdraw money, but was unable to. Still says that the transaction is pending? Will this money disappear??",CASH
+B77-00863,Can you please tell me why my cash withdrawal is still pending?,CASH
+B77-00865,"I Withdrew cash from an ATM earlier but it shows up as pending in the app. How can this still be pending, I received the cash already?",CASH
+B77-00867,I made a cash withdraw and it shows up as pending why is that?,CASH
+B77-00869,What should I do if I see a withdrawal is pending?,CASH
+B77-00875,"My card was declined and I did not receive money from the ATM earlier, yet it show on my account that it is pending.",CASH
+B77-00890,Are EUR exchanges allowed?,CHARGES
+B77-00895,I need to know what flat currencies you support for holding and exchange.,CHARGES
+B77-00901,Which fiat currencies are supported by you?,CHARGES
+B77-00909,What other fiat currencies can I use?,CHARGES
+B77-00913,What types of foreign money can be used with this service.?,CHARGES
+B77-00915,What fiat currencies do you support?,CHARGES
+B77-00920,what currencies do you accept?,CHARGES
+B77-00924,What fiat currencies are used with holdings and exchanges?,CHARGES
+B77-00926,Can I have multiple currencies in my account?,CHARGES
+B77-00929,What currencies do you support?,CHARGES
+B77-00936,What kind of fiat currencies are supported for holding and exchange?,CHARGES
+B77-00942,Will you be adding more currencies in the future?,CHARGES
+B77-00943,How can I hold and exchange fiat currencies?,CHARGES
+B77-00955,What currency is supported for exchanges and holding?,CHARGES
+B77-00959,What country's money can I hold currency in?,CHARGES
+B77-00966,How can I exchange to EUR?,CHARGES
+B77-00970,Which fiat currencies can I use through this app?,CHARGES
+B77-00976,What fiat currencies are used for holdings?,CHARGES
+B77-00979,Is it possible to hold money in different currencies?,CHARGES
+B77-00981,are multiple currencies acceptable?,CHARGES
+B77-00985,What fiat currencies are supported?,CHARGES
+B77-00988,"I want to hold and exchange fiat currencies, what can I use to do so?",CHARGES
+B77-01003,Could you tell me the fiat currencies that you work with?,CHARGES
+B77-01006,Can you tell me if I can hold money in several currencies?,CHARGES
+B77-01008,I need to get my card quickly,CARDS
+B77-01022,How long will delivery to the US take?,CARDS
+B77-01025,I'm worried my card might be lost in the mail? How long does it usually take to arrive?,CARDS
+B77-01033,How long will this take to get to me?,CARDS
+B77-01041,If I order a card when does it arrive?,CARDS
+B77-01043,How long is delivery to the US?,CARDS
+B77-01055,Can cards be dispatched on a specific date?,CARDS
+B77-01056,Can I have it by a certain date?,CARDS
+B77-01058,How long will it take my card to get here?,CARDS
+B77-01064,How long will it take to get to the US?,CARDS
+B77-01071,How long is the delivery to the US?,CARDS
+B77-01073,"I haven't received my card yet, how long does it normally take?",CARDS
+B77-01097,I need my card delivered as soon as possible.,CARDS
+B77-01099,When will I receive my card?,CARDS
+B77-01101,How long does it take for a card to arrive?,CARDS
+B77-01106,Are the delivery days flexible?  My schedule only allows me to be a available on specific dates.,CARDS
+B77-01107,How many days to deliver to a US customer?,CARDS
+B77-01117,I need my card immediately.,CARDS
+B77-01118,When will it be delivered to the US?,CARDS
+B77-01123,Does the auto top-up have any limits?,TOPUPS
+B77-01136,Do I need to set a limit on auto top-up?,TOPUPS
+B77-01141,Tell me where I can find the auto top up feature and a little bit about it please.,TOPUPS
+B77-01145,Are there any limit on the auto top-up?,TOPUPS
+B77-01148,I would like to top up my account automatically. How do I do that?,TOPUPS
+B77-01151,Can I schedule future top ups?,TOPUPS
+B77-01153,I need to know the if there is a limit on the amount for auto top-up.,TOPUPS
+B77-01156,"If there isn't a lot of money left, will it automatically top-up money?",TOPUPS
+B77-01159,If I am running low on credit can I auto top up?,TOPUPS
+B77-01175,What is the limit on Auto top?,TOPUPS
+B77-01192,Do you offer auto top ups?,TOPUPS
+B77-01193,Is there a limit on auto top-up?,TOPUPS
+B77-01195,What's the limit for auto top-up?,TOPUPS
+B77-01196,How do I top-up automatically?,TOPUPS
+B77-01197,How do i access the auto top-up option?,TOPUPS
+B77-01200,Can I set it up to add money every few days automatically while I am traveling?,TOPUPS
+B77-01202,Is there a function where I can top-up automatically?,TOPUPS
+B77-01206,I want to use auto top-up. Is there a limit?,TOPUPS
+B77-01210,What is the maximum times I can auto top-up?,TOPUPS
+B77-01211,How many times can I auto top-up?,TOPUPS
+B77-01213,"What, if any, is the limit  for auto top-up?",TOPUPS
+B77-01215,Will the system automatically top up itself?,TOPUPS
+B77-01220,Can it automatically top up my account?,TOPUPS
+B77-01234,"When traveling, is it possible for it to add money at specific time intervals?",TOPUPS
+B77-01236,auto-top up option can be found where?,TOPUPS
+B77-01242,I know there's an auto-top option but I can not locate it when I look?,TOPUPS
+B77-01244,What is the auto top-up limit?,TOPUPS
+B77-01246,I can't use my card because it is not working.,CARDS
+B77-01254,I have not been able to use this card.,CARDS
+B77-01267,I am unable to use my card for some reason.,CARDS
+B77-01282,Why doesn't my card work for any transactions?,CARDS
+B77-01285,What do I do if the machine rejects my card?,CARDS
+B77-01286,Something's wrong my card won't work.,CARDS
+B77-01294,I am unable to use my card.,CARDS
+B77-01301,I can't seem to use my card. Can you help?,CARDS
+B77-01303,Why is my card not working anymore?,CARDS
+B77-01305,What's wrong with my card? The clerk at the grocery store said it was declined.,CARDS
+B77-01309,I wasn't able to use my card today when I went out for lunch. Wondering why that is?,CARDS
+B77-01314,What can I do to make my physical card work?,CARDS
+B77-01317,Can you tell me whats going on with my card it seems to be not working?,CARDS
+B77-01325,Need help to get my card to work.,CARDS
+B77-01328,Why won't the machine accept my card anymore?,CARDS
+B77-01335,I tried to purchase airline tickets online this morning and my card information isn't working. Is there something going on with my account?,CARDS
+B77-01344,Please help me!  My physical card isn't working right.,CARDS
+B77-01345,My card stopped working. How do I check if there is a freeze on it?,CARDS
+B77-01346,"I don't know what's wrong with my card, but it has not worked at multiple places today.",CARDS
+B77-01349,What's going on? My card wont accept any transactions.,CARDS
+B77-01351,My card won't work right now.,CARDS
+B77-01359,"I need to exchange between different currencies, like GBP and USD. Can I do that with your app?",CHARGES
+B77-01366,How can I change USD to GBP?,CHARGES
+B77-01367,What currencies can be exchanged in the app?,CHARGES
+B77-01372,What do I do to exchange currency?,CHARGES
+B77-01379,Is currency exchange possible?,CHARGES
+B77-01381,Can I use this app for both USD and GBP?,CHARGES
+B77-01382,I am trying to find out how to exchange currency X with currency Y.,CHARGES
+B77-01384,"With this app, will I be able to exchange currency?",CHARGES
+B77-01391,I want to exchange USD and GBP with the app,CHARGES
+B77-01393,How can I convert currencies?,CHARGES
+B77-01399,Where can I get my currencies exchanged?,CHARGES
+B77-01402,"I might need to exchange between USD and GBP, is this possible with your app?",CHARGES
+B77-01404,Do you support changing the currency I use?,CHARGES
+B77-01405,Can I convert money into different currencies?,CHARGES
+B77-01407,How to exchange my currency,CHARGES
+B77-01409,"I no longer need AUD, I need GBP instead, how can I make this happen?",CHARGES
+B77-01417,Can I exchange from USD to GBP?,CHARGES
+B77-01421,Is it possible to change from USD to GBP with your App?,CHARGES
+B77-01423,Can I use this app to exchange between dollars and pounds?,CHARGES
+B77-01435,Can I exchange currency for different types?,CHARGES
+B77-01436,Does this app exchange currencies?,CHARGES
+B77-01437,Is it possible to exchange currencies on the app?,CHARGES
+B77-01440,What's the procedure with currency exchange?,CHARGES
+B77-01442,Will it be possible to change from USD to GBP with this App?,CHARGES
+B77-01448,How can I exchange currencies in the app?,CHARGES
+B77-01461,Can this app be used to exchange currencies?,CHARGES
+B77-01465,Whats types of currency can I exchange?,CHARGES
+B77-01471,Can this app exchange American and English currency?,CHARGES
+B77-01473,Does the app allow for exchanges between currencies?,CHARGES
+B77-01476,Has there been any activity on my card today?,FRAUD
+B77-01489,A fee shouldn't apply to me if my card was stolen.,FRAUD
+B77-01490,"My card has been stolen. I reported it with the police, but I need to report it with you as well.",FRAUD
+B77-01499,My bag got stolen with all my cards. Can you please cancel my card and send a new one?,FRAUD
+B77-01501,"Help!  I fear that my card was stolen,",FRAUD
+B77-01502,Someone stole my card!,FRAUD
+B77-01505,My card is missing!  Help!,FRAUD
+B77-01510,I think that the card is stolen.  What are my next steps?,FRAUD
+B77-01516,"My card was lost on vacation, I don't know where it is. Can you help me take care of this immediately?",FRAUD
+B77-01518,My card has been lost! help!,FRAUD
+B77-01523,My card has gone missing.,FRAUD
+B77-01525,I can't find my card!  What should I do?,FRAUD
+B77-01536,I think someone stole my card because I can't find it.,FRAUD
+B77-01537,What are the steps I need to do if I have a stolen card?,FRAUD
+B77-01539,I think my card is lost.  What do I do?,FRAUD
+B77-01546,What do I do if my card was stolen.,FRAUD
+B77-01549,How do I report my card as lost or stolen?,FRAUD
+B77-01556,My card was stolen last night.,FRAUD
+B77-01559,How old do you need to be to use the banks services?,ACCOUNT
+B77-01564,Is there any age limit?,ACCOUNT
+B77-01566,Hold old do my kids have to be to use the service?,ACCOUNT
+B77-01570,What is needed for my daughter to open an account?,ACCOUNT
+B77-01572,What is the process for setting up and account for my child?,ACCOUNT
+B77-01578,Do you have any age limit?,ACCOUNT
+B77-01580,Could I open an account for children?,ACCOUNT
+B77-01582,Can my children get an account?,ACCOUNT
+B77-01587,What are the requirements to open an account for a minor?,ACCOUNT
+B77-01591,What is the minimum age required to open an account with your service?,ACCOUNT
+B77-01595,Do you have an age limit?,ACCOUNT
+B77-01597,Could my daughter open an account?,ACCOUNT
+B77-01600,What are the age requirements for service?,ACCOUNT
+B77-01602,Is there a possibility to open an account for my sons and daughters?,ACCOUNT
+B77-01610,What is the age limit?,ACCOUNT
+B77-01620,I'd like to open an account for my children. How can I do that?,ACCOUNT
+B77-01630,How old do my kids need to be to use your service?,ACCOUNT
+B77-01633,Can my teenager have an account?,ACCOUNT
+B77-01636,As my kids get older are they able to get set up with their own accounts?,ACCOUNT
+B77-01638,How many years old do I have to be?,ACCOUNT
+B77-01640,Do you have any accounts for children ?,ACCOUNT
+B77-01643,How old can one use your service?,ACCOUNT
+B77-01644,Do you have to be 18 to make an account?,ACCOUNT
+B77-01645,Would I be able to get an account for my child?,ACCOUNT
+B77-01649,My daughter needs to open account.,ACCOUNT
+B77-01659,My daughter needs an acount.,ACCOUNT
+B77-01661,Is there a certain age I need to be?,ACCOUNT
+B77-01662,Is my child too young to sign up?,ACCOUNT
+B77-01665,What's the youngest I can be to open an account?,ACCOUNT
+B77-01666,Do you have an age requirement when opening an account with your service?,ACCOUNT
+B77-01667,Is it possible for me to set up separate accounts for my kids?,ACCOUNT
+B77-01668,I have exceeded the number of PIN attempts,CARDS
+B77-01671,Help me unblock my account.  I entered the PIN wrong too many times.,CARDS
+B77-01673,My PIN tries have run out. Now what?,CARDS
+B77-01675,"After inputting the wrong pin too many times, can you now help me unblock my pin?",CARDS
+B77-01684,I entered a wrong PIN too many times. How can I fix this?,CARDS
+B77-01686,When I was drunk I got my card stuck in your machine because i mis-typed my PIN. What do I need to do to get it restored?,CARDS
+B77-01687,I cannot try my PIN anymore.,CARDS
+B77-01696,How can I get my PIN unblocked?,CARDS
+B77-01702,Will you help me unblock my pin after putting in the wrong pin too many times?,CARDS
+B77-01707,"My PIN is locked, how do I unlock it?",CARDS
+B77-01720,My account is locked because I used the wrong pin too many times.  Please help.p,CARDS
+B77-01726,I managed to drunken block my card :(( Help!,CARDS
+B77-01727,Why is my PIN blocked?,CARDS
+B77-01733,What do I do if I have exceeded all my PIN tries?,CARDS
+B77-01734,How do I get unblocked?,CARDS
+B77-01740,I forgot what my pin number is and now am blocked can you help me get in?,CARDS
+B77-01748,Where do I go to unblock my PIN?,CARDS
+B77-01755,I have exceeded all my PIN tries,CARDS
+B77-01758,Guide me on how to unblock my PIN,CARDS
+B77-01762,"My PIN seems to be blocked, help me access it?",CARDS
+B77-01763,How do I unblock my card?,CARDS
+B77-01775,How do I unlock my account after typing in the wrong PIN too many times?,CARDS
+B77-01782,I can't figure out how to unblock my pin number. Can you help me?,CARDS
+B77-01787,how many days processing new card?,CARDS
+B77-01791,What do I have to do to get the contactless to work?,CARDS
+B77-01793,Why wasn't my contactless accepted at the metro?,CARDS
+B77-01812,"I was trying to use contactless earlier, but it didn't work.",CARDS
+B77-01817,"What is the reason when I tried to pay contactless at the bus, it didnt work?",CARDS
+B77-01826,Do you receive SWIFT transfers?,CHARGES
+B77-01836,Am I charged for receiving money?,CHARGES
+B77-01843,Will I be charged for receiving money?,CHARGES
+B77-01844,To receive money are there charges?,CHARGES
+B77-01850,why do you charge for transfers?,CHARGES
+B77-01852,What is the charge to make a transfer,CHARGES
+B77-01859,Would I be able to use SWIFT transfers?,CHARGES
+B77-01872,Is there a charge for getting my money?,CHARGES
+B77-01879,What does a transfer cost?,CHARGES
+B77-01889,Are you aware of any charges for receiving money?,CHARGES
+B77-01910,Do I pay a fee for SEPA transfers?,CHARGES
+B77-01914,Do you charge for transfers?,CHARGES
+B77-01917,Is there a top up fee?,CHARGES
+B77-01918,are SWIFT transfers an option?,CHARGES
+B77-01919,How much does it cost to do a transfer?,CHARGES
+B77-01921,What are the charges for recieving SEPA transfers?,CHARGES
+B77-01922,Are there any fees associated with receiving money?,CHARGES
+B77-01924,Is there any fees associated with receiving money with this account?,CHARGES
+B77-01925,Will I be charged to top off my account?,CHARGES
+B77-01930,I am under the impression that my top up is still pending,TOPUPS
+B77-01933,I have a top-up that's still pending and wanted to know about it.,TOPUPS
+B77-01934,"It is still pending, I am still waiting. Your system just shows my top-up as pending. What is happening?",TOPUPS
+B77-01936,What if my top up doesn't go through?,TOPUPS
+B77-01938,Says that my top-up is incomplete?,TOPUPS
+B77-01940,My top up did not go through yet.,TOPUPS
+B77-01942,How long will my top-up stay pending?,TOPUPS
+B77-01944,"Something is wrong with the top up! I'm a regular customer and use your service all the time, usually this works but now it just shows up as pending",TOPUPS
+B77-01947,When will my top-up happen?,TOPUPS
+B77-01960,Why hasnt my top up gone through yet?? I thought it was suppose to be instant? Am I wrong? Why is it still pending?,TOPUPS
+B77-01969,I attempted to top up my account but it's been frozen in a pending state for well over an hour now! Is this normal? I'm a new customer and this is my first time doing this. I assumed it would be done quicker than this.,TOPUPS
+B77-01970,My account is  new  why can I  not top up,TOPUPS
+B77-01974,I'm a new customer and tried topping up today for the first time. It's still pending and doesn't seem to be working. I need to get this fixed.,TOPUPS
+B77-01975,"Needed gas, been delayed for half an hour.Please fix it!",TOPUPS
+B77-01980,My top-up seems to be pending for a long time?,TOPUPS
+B77-01981,"I already paid to top-up but the funds aren't available yet, where are they?",TOPUPS
+B77-01989,I topped up about half an hour ago and the charge is still pending. I'm a new customer and today is my first time doing this. Can you fix it? It doesn't seem to be working.,TOPUPS
+B77-01995,I believe my top up is still pending,TOPUPS
+B77-01998,My money hasn't been deposited yet. When will it be?,TOPUPS
+B77-01999,I'm still waiting for my top-up to go through,TOPUPS
+B77-02017,Should my top up still be pending?,TOPUPS
+B77-02026,"My top up keeps showing pending?  How long will things be like this?  Days, weeks, months?  I need the money quite urgently for an important coffee purchase, can you please let me know when top up will work?",TOPUPS
+B77-02031,There is a top up that has been pending for an hour and I don't know why.  I was expecting it immediately and need it now!,TOPUPS
+B77-02034,Is there a reason that my top-up is still pending?,TOPUPS
+B77-02038,"Is there something wrong with my top up I did an hour ago? it's still pending. I need that money, i cant afford to wait or have it come back to me.",TOPUPS
+B77-02040,"How come my top-up didn't go through instantly, like it usually does?",TOPUPS
+B77-02041,It's been some time since refilled the top-up.,TOPUPS
+B77-02044,top up not completed,TOPUPS
+B77-02047,How long does it take for a top up to be approved?,TOPUPS
+B77-02051,Can you look into why my most recent top-up is showing as pending? I thought it was supposed to be instantaneous.,TOPUPS
+B77-02054,"I topped up last night but don't have any funds, why not?",TOPUPS
+B77-02055,How long should it take for my top-up to finish? I've been waiting a while.,TOPUPS
+B77-02056,Is there a reason my top-up has not gone through?,TOPUPS
+B77-02063,What is wrong with my top-up?,TOPUPS
+B77-02064,When will my top up process?,TOPUPS
+B77-02065,Can you explain to me why a top-up would still be pending?,TOPUPS
+B77-02067,Isn't my top-up supposed to mean its complete?,TOPUPS
+B77-02073,"Hello, I'm a brand new customer and tried topping up for the first time today. It has been pending for half an hour and doesn't seem to be working. Please resolve this.",TOPUPS
+B77-02086,How do i cancel a charge?,TRANSFERS
+B77-02099,I need to cancel a transaction please!,TRANSFERS
+B77-02101,"Could I please cancel my transfer, I paid it into the wrong account. I need to pay it into the right account by tomorrow.",TRANSFERS
+B77-02108,I need to stop a transaction that I made.,TRANSFERS
+B77-02110,"My transfer was wrong, are you able to stop it before it goes through please?",TRANSFERS
+B77-02111,I used the wrong account.,TRANSFERS
+B77-02117,"I stupidly initiated a rent payment from the wrong account yesterday. It can't be paid from that account, but it really needs to get paid on time. Am I able to move the payment to the right account?",TRANSFERS
+B77-02119,"I don't think the transaction has gone through, so can I cancel a transfer?",TRANSFERS
+B77-02123,I entered a typo when I was transferring money and now I've sent it to an incorrect account.  This is so bad!  I need it cancelled now.,TRANSFERS
+B77-02129,"who do I talk to, to cancel a transfer?",TRANSFERS
+B77-02130,Help! I need to cancel a transaction.,TRANSFERS
+B77-02141,Is there a way to revert a transaction?,TRANSFERS
+B77-02147,"I made a transaction, but I made it to an account I didn't mean to make it to.",TRANSFERS
+B77-02149,I need to reverse a transaction,TRANSFERS
+B77-02150,I just realised I made the wrong payment yesterday. Can you please change it to the right account? It's my rent payment and really really needs to be in the right account by tomorrow,TRANSFERS
+B77-02152,Please help!  The app won't let me cancel a money transfer.  I accidently sent money to an account that wasn't mine.  I need this cancelled immediately.,TRANSFERS
+B77-02158,"I need you to stop the transfer I just started as soon as possible, I just realized it's not correct!",TRANSFERS
+B77-02163,I need urgent help. I realize I sent my payment to the wrong account number. I made a typo. Please cancel the transfer immediately. I cannot do anything from the app.,TRANSFERS
+B77-02170,A payment I made is for a wrong amount can you help me correct the mistake.,TRANSFERS
+B77-02174,"I made a mistake of transferring, can I cancel my previous transfer?",TRANSFERS
+B77-02178,I want to take back my transaction,TRANSFERS
+B77-02184,Is it possible to cancel my transfer?,TRANSFERS
+B77-02186,I goofed up and used the wrong account.  Please help.,TRANSFERS
+B77-02193,"I have arranged a transfer, but no longer need to send it. How do I stop the transfer?",TRANSFERS
+B77-02203,"Cancel my transfer, please.",TRANSFERS
+B77-02209,How can I cancel a transaction to a wrong account?,TRANSFERS
+B77-02211,Please cancel the transfer I just made.  I put in the wrong account number and can't seem to stop it on the app.,TRANSFERS
+B77-02214,I need immediate assistance in canceling a transfer which was a mistake. Please help me quickly so this does not go through.,TRANSFERS
+B77-02216,The wrong account was used during a transaction.,TRANSFERS
+B77-02224,Help please!  My rent payment is coming out tomorrow and I made a payment mistake yesterday! Can you put in in the correct account?,TRANSFERS
+B77-02228,A transfer has been made in my account that I need to cancel.  This was a mistake on my part and I hope we can get this resolved quickly.,TRANSFERS
+B77-02230,I'm really upset because I made a typo during a transfer and now I've sent money to the wrong account.  I can't fix this with the app.  Please help me immediately!,TRANSFERS
+B77-02239,What's the limit to how much I can top up?,TOPUPS
+B77-02249,What is the greatest number of times that I can top-up?,TOPUPS
+B77-02250,Tell me if there is a limit to top-up.,TOPUPS
+B77-02257,How much can I top up in a day?,TOPUPS
+B77-02265,Can I top-up any amount I wish on any given day?,TOPUPS
+B77-02273,What is the most that I can top-up to a card?,TOPUPS
+B77-02284,It seems I need to get information on limits for top-ups.,TOPUPS
+B77-02285,Are there any top-up limits involved?,TOPUPS
+B77-02287,Are there limits with top-up?,TOPUPS
+B77-02288,What is the max top-up?,TOPUPS
+B77-02300,Is the top-up amount unlimited?,TOPUPS
+B77-02309,Do top-ups have a limit?,TOPUPS
+B77-02311,Can I use as many top-ups as I want?,TOPUPS
+B77-02314,Can you tell me the limit for top ups?,TOPUPS
+B77-02332,Why did I only receive a partial amount of what I tried to withdraw?,CASH
+B77-02333,my atm transaction was wrong,CASH
+B77-02338,When I went to withdraw cash today the ATM gave me the wrong amount of cash. The app is showing a larger amount.,CASH
+B77-02348,Asked for $100 but only got $20. Why would this happen?,CASH
+B77-02356,The amount of cash I received was not the full amount,CASH
+B77-02359,I received less cash than the amount I specified in the ATM.,CASH
+B77-02362,Why did I not get the amount of money I requested?,CASH
+B77-02363,I'm at the ATM right now and it only allowed me to withdraw 10 pounds instead of my requested 30. What's going on? How can I fix this?,CASH
+B77-02364,I got $20 when I should've gotten $100,CASH
+B77-02376,Why didn't I receive the right amount of cash at the ATM?,CASH
+B77-02379,The amount of cash I selected to withdraw is different than what I received.,CASH
+B77-02394,I did not receive my full withdrawal amount,CASH
+B77-02397,"Help, your app is showing a larger WD than I actually did earlier at an ATM.",CASH
+B77-02403,I asked for more cash than what was received,CASH
+B77-02407,I tried withdrawing but my cash is not showing up?,CASH
+B77-02415,I was given the wrong amount of cash,CASH
+B77-02427,My cash received does not match what has been requested,CASH
+B77-02429,I was not distributed all of cash that I requested,CASH
+B77-02430,The machine gave me the wrong amount of cash.,CASH
+B77-02433,Why didn't I get the amount I requested at the ATM?,CASH
+B77-02434,The ATM didn't give me enough money! I asked for more than it gave. What do I do?,CASH
+B77-02438,"If the ATM only gave me 10 pounds instead of the 30 I requested, what do I do?",CASH
+B77-02443,The ATM shows a withdraw of the amount of money I requested but I didn't revieve that amount in cash.,CASH
+B77-02450,Cash withdrawal was incorrect at ATM.,CASH
+B77-02452,Why did the ATM give me less money than what I requested?,CASH
+B77-02462,"Please help me with the amount that i have withdrawn from the ATM today, the ATM has given me wrong sum of amount, and i could see that the app is displaying the greater amount than taken out.",CASH
+B77-02468,I could not get the cash I wanted,CASH
+B77-02476,There was a limited amount of money available at the time of my transaction.,CASH
+B77-02479,The ATM is messed up. It gave me less than I wanted.,CASH
+B77-02484,I tried pulling out money at the ATM and it gave me an incorrect amount back.,CASH
+B77-02488,"Hi, Today i have withdrawn cash from ATM but i got wrong amount and in the app it is showing much more amount than that.",CASH
+B77-02491,How can I request cash back? The ATM just gave me a different amount than what I've been actually charged though...,CASH
+B77-02495,I only got some of the cash I requested from the ATM,CASH
+B77-02496,"I am at the ATM and tried to withdraw 30 pounds and it only gave me 10 pounds, what do I do?",CASH
+B77-02498,I did not receive the correct amount of cash.,CASH
+B77-02515,Tell me why there is a fee for a card payment.,CHARGES
+B77-02517,I paid with my card so so why was I charged a transaction fee?,CHARGES
+B77-02518,"I shouldn't have been charged but I see a fee, why?",CHARGES
+B77-02520,A fee came along with me paying with card,CHARGES
+B77-02521,I had to pay a fee when buying items with my card.,CHARGES
+B77-02534,"On a card payment, why is there a fee?",CHARGES
+B77-02544,I bought something with my card and I was charged a fee,CHARGES
+B77-02549,I have a fee showing from last time I used my card.,CHARGES
+B77-02555,Why was there a fee for paying by card?,CHARGES
+B77-02556,How did the extra charge on my card come in effect?,CHARGES
+B77-02559,I was made to pay a fee for making a transaction with card.,CHARGES
+B77-02564,Why was I charged a fee? I thought shopping was free?,CHARGES
+B77-02566,What is this fee for card payment?,CHARGES
+B77-02567,I saw a fee on my app from one of my payments and I wasn't sure where it came from. Is there a way you can tell me when there's an additional fee for my payments?,CHARGES
+B77-02573,Why am I getting a fee on a card payment?,CHARGES
+B77-02577,Can you explain why I am now getting charged a fee for using my card?,CHARGES
+B77-02578,"There are multiple instances where you added a fee to the payment, as well as some where you didn't. Do you have an outline of when a fee will be added?",CHARGES
+B77-02589,An extra fee has been added to my card payment is this correct?,CHARGES
+B77-02601,There was an extra fee when I paid with the card.,CHARGES
+B77-02608,Why is there a charged fee for debit or credit card payment?,CHARGES
+B77-02609,Am I getting charged for making a payment?,CHARGES
+B77-02612,I paid with my card and I was charged a fee,CHARGES
+B77-02616,Is there a place to check for fee for payments? I feel like I'm getting charged too much at times.,CHARGES
+B77-02617,I need to be made aware when I am being charged an extra amount for payments please. I looked over the app earlier and noticed an additional feel related to one of the payments. I was not warned about this before.,CHARGES
+B77-02618,Why was I charged extra when paying with card?,CHARGES
+B77-02619,Why am I charged a fee when using my debit or credit card?,CHARGES
+B77-02621,Why was the price higher when I paid with my card?,CHARGES
+B77-02622,I just made an order and noticed an extra fee. Why have you charged me this without informing me?,CHARGES
+B77-02623,I didn't know I was going to get charged to use my card.,CHARGES
+B77-02632,I was charged for using my card?,CHARGES
+B77-02634,Where can I check to see if there will be a fee added to my payment? Are there specific instances that will result in a fee added?,CHARGES
+B77-02637,How was I charged extra when I used my card to pay?,CHARGES
+B77-02642,Let me know when you charge for payments. I just checked the app and saw a fee that I wasn't warned about.,CHARGES
+B77-02643,What is the charge for paying with my card?,CHARGES
+B77-02646,I was unaware of the additional charge that was added onto my previous payment. A notification of extra charges would be appreciated in the future.,CHARGES
+B77-02647,I don't think I should have been charged a fee to use my card.,CHARGES
+B77-02649,"How do I see what fees I am supposed to be charged on my account? I've noticed fees on some transactions, but not on others. This is very confusing and I cannot find a pattern to what I am being charged?",CHARGES
+B77-02655,Please tell my why I was charged a fee for using my card?,CHARGES
+B77-02660,I just saw a fee on my account. When do these get charged?,CHARGES
+B77-02661,Is it normal to get charged extra when i use my card?,CHARGES
+B77-02683,what is this extra charge with my purchase?,CHARGES
+B77-02695,Why am I being charged a fee for using my card? If there is some print out of places that charge me can you please send me that?,CHARGES
+B77-02696,How can I tell if there will be a fee added to my payment or not?,CHARGES
+B77-02700,What is the time frame that it usually takes for a transfer to come through? I have a friend needing it immediately but it has yet to come through.,TRANSFERS
+B77-02703,"I have done a transfer within the country the day before yesterday, but it's still not there yet. Can you please check what's going on with that, the account number definitely is the right one, I've checked that already.",TRANSFERS
+B77-02704,"I have done a transfer within the country the day before yesterday, but it's still not there yet. Can you please check what's going on with that, the account number is the right one, I've checked that several times already.",TRANSFERS
+B77-02705,My money transaction hasn't arrived.,TRANSFERS
+B77-02711,Why isn't the recipient seeing the transaction? I just sent the money.,TRANSFERS
+B77-02724,Why did the funds not transfer to another recipient?,TRANSFERS
+B77-02735,Why hasn't my transaction arrived?,TRANSFERS
+B77-02736,When are you going to transfer the money?,TRANSFERS
+B77-02744,"How much time do transfers take? I sent money to a friend who needs it fast. It's been hours, and the money has not gone through.",TRANSFERS
+B77-02745,"How long should a transfer normally take to process completely? I have a friend that needs it right away, but it's already been 2 hours and she hasn't received it.",TRANSFERS
+B77-02749,I need to transfer some money to a friend who is in urgent need of some fast cash. How long will it take before she can use that money?,TRANSFERS
+B77-02750,Two days ago I did a transfer to another account within the country.  It doesn't appear the transfer went through.  I have verified the account number several times.  Could you please check on this for me?,TRANSFERS
+B77-02752,When will the transaction be done?,TRANSFERS
+B77-02756,I am just waiting for the transaction to be completed.,TRANSFERS
+B77-02757,How long do I have  to wait for my transaction to be completed?,TRANSFERS
+B77-02768,I set up a payment to a new payee and sent some money but the person I'm sending it to has not received it.  Can you check where the money is?,TRANSFERS
+B77-02769,My new landlord says he hasn't received the rent payment that I transferred a couple days ago. I've already checked the account numbers and they are correct. Can you tell me what's going on with this transaction that the transfer isn't showing up on my landlord's end?,TRANSFERS
+B77-02772,How long does it take for the transfer to go through?,TRANSFERS
+B77-02793,Why can't the recepient of my money transaction see it?,TRANSFERS
+B77-02802,I've checked multiple times to make sure the account number listed is the right one after attempting to make a transfer within the country the day before yesterday. The transfer is still not available so can you please find out what is going on?,TRANSFERS
+B77-02808,Why didn't my transfer get to the recipient?,TRANSFERS
+B77-02817,I have a friend who needs money as soon as possibly. If I were to transfer it how long will it take to get to her?,TRANSFERS
+B77-02822,My transfer didn't arrive to the recipient,TRANSFERS
+B77-02824,The recipient can not locate funds.,TRANSFERS
+B77-02828,"|I moved out of my old house two weeks ago and cancelled my direct debit to my old landlord, this direct debit was working fine.  Now I've moved in to a new place and set up a transfer to a new landlord but it's not reached her yet, can you check it please?",TRANSFERS
+B77-02843,I transferred some money to a friend of mine who urgently needs some money right now. How long will it take to get to her?,TRANSFERS
+B77-02844,"I sent a payment, but the person I sent it to says they don't have it",TRANSFERS
+B77-02848,I sent some money but the intended recipient says it hasn't arrived,TRANSFERS
+B77-02849,Could you please help me?  I made my rent payment and have double checked that I sent it to the right account.  The person receiving it says he has not received it but it shows complete on my side.,TRANSFERS
+B77-02851,Why hasn't my transaction arrived to my friend yet?,TRANSFERS
+B77-02865,I sent a transfer to a friend that needs it urgently. It has already been 2 hours and still hasn't come through to her. How long does it normally take?,TRANSFERS
+B77-02880,what cards and currencies are accepted?,CARDS
+B77-02881,How can I top up my card with another card?,CARDS
+B77-02885,can i use my mastercard to add money to my account,CARDS
+B77-02886,What types of cards and money do you accept?,CARDS
+B77-02897,why don't you accept american express for adding money to my account,CARDS
+B77-02900,I only have one other credit card from the US. Do you accept that?,CARDS
+B77-02903,I have another card from the U.S. Will you be able to accept that one?,CARDS
+B77-02928,Are cards from the US accepted?,CARDS
+B77-02934,"If I top up by card, what options do I have re: currency and card type?",CARDS
+B77-02938,Can I electronically transfer funds into my account from my American Express?,CARDS
+B77-02947,What type of card can I use to top up?,CARDS
+B77-02952,how do i add money from my amex card to top up,CARDS
+B77-02953,What cards and currencies can I use to top up my account?,CARDS
+B77-02956,"If I want to add funds to the account using American Express, how do I do that?",CARDS
+B77-02967,I only have a card from the US is that okay?,CARDS
+B77-02972,How can I pay for top-ups?,CARDS
+B77-02974,Can you tell me which cards and currencies are supported?,CARDS
+B77-02975,"I would like to top up via credit card, which credit cards do you support?",CARDS
+B77-02977,"If I want to topup by card, how do I do it?",CARDS
+B77-02979,"I want to top up by card, what do you support?",CARDS
+B77-02981,I want to top up my account. What payment methods are supported?,CARDS
+B77-02984,My card wants to be topped what do you guys support?,CARDS
+B77-02985,do you accept from usa credit card?,CARDS
+B77-02989,What currencies can be used for top up?,CARDS
+B77-02990,"Do I have to top up in euros if I use a card, or can I use a different currency?",CARDS
+B77-02998,I want to add funds to my account. What payment methods are accepted?,CARDS
+B77-03003,Can you give me a virtual card?,CARDS
+B77-03008,Where is my virtual card?,CARDS
+B77-03009,Where are the virtual cards?,CARDS
+B77-03014,Why haven't I gotten a virtual card yet?,CARDS
+B77-03016,Can i have a virtual card?,CARDS
+B77-03017,Please explain to me the process of getting a virtual card.,CARDS
+B77-03021,How to order a virtual card,CARDS
+B77-03034,What is the way to go about getting a virtual card?,CARDS
+B77-03035,How can I receive a virtual card?,CARDS
+B77-03038,how to get virtual card,CARDS
+B77-03045,How do I get a virtual card on my device?,CARDS
+B77-03050,I would love one of the virtual cards!,CARDS
+B77-03052,I have yet to receive my virtual card,CARDS
+B77-03058,How come I didn't get a virtual card yet?,CARDS
+B77-03059,And do you have virtual cards instead of physical ones?,CARDS
+B77-03060,How do I go about getting a virtual card?,CARDS
+B77-03068,Where can I sign up for a virtual card?,CARDS
+B77-03070,Are there virtual cards,CARDS
+B77-03076,What is the virtual card and how can i get one?,CARDS
+B77-03079,Where is my virtual card located?,CARDS
+B77-03080,Why have I not yet received my virtual card?,CARDS
+B77-03088,explain the virtual card,CARDS
+B77-03094,Please tell me how I can get a virtual card.,CARDS
+B77-03100,Can I tell what business will take this card?,CARDS
+B77-03102,Is the card welcomed by everybody?,CARDS
+B77-03105,What retailers accept my card?,CARDS
+B77-03107,Will this card work all over the world?,CARDS
+B77-03108,WHAT IS THE ATMOSPHERE OF IT,CARDS
+B77-03111,Can I pay online with my card?,CARDS
+B77-03113,Who accepts the card?,CARDS
+B77-03117,"
+Where can I use my card?",CARDS
+B77-03118,Where can I use my Mastercard?,CARDS
+B77-03126,Is there a list of where I can use my card?,CARDS
+B77-03136,Can I use my card for online payments?,CARDS
+B77-03139,Which merchants accept this card?,CARDS
+B77-03145,Will my card work at all merchant locations?,CARDS
+B77-03157,Has my top-up been cancelled?,TOPUPS
+B77-03159,For what reason did my top-up get cancelled?,TOPUPS
+B77-03165,I believe my top up was reverted.,TOPUPS
+B77-03168,Why did my top up get reverted?,TOPUPS
+B77-03177,My top-up was cancelled and I am writing to ask if I need to complete the 3D Secure authentication section before I submit it.,TOPUPS
+B77-03193,"Did you lose my money? I had added funds through top-up not long ago and I know they were in my account, but they seem to have disappeared. What happened?",TOPUPS
+B77-03194,What happened to my top-up? I think it was cancelled.,TOPUPS
+B77-03195,Why did my top-up get reverted?,TOPUPS
+B77-03199,"My money is gone. I had topped up recently and saw it was there and went through, but now it's disappeared, what is happening?",TOPUPS
+B77-03202,My thoughts were that you offered crypto top up which does not seem to be working. The money has now been taken from my account. What is the problem here?,TOPUPS
+B77-03204,"I think my top up may have been reverted, what do I do?",TOPUPS
+B77-03205,What is the status of my top up?,TOPUPS
+B77-03210,Why is my top-up showing as cancelled?,TOPUPS
+B77-03218,I thought crypto top up with something you offer. This is not working. The money has been deducted from my account. Can you find out what's going on?,TOPUPS
+B77-03219,"Hi, I have done a topup, but my money was reverted. Please look into this issue.",TOPUPS
+B77-03226,Why is my top-up showing as reverted?,TOPUPS
+B77-03233,How do I tell if my top up was reverted?,TOPUPS
+B77-03245,When I topped up the app reverted it.,TOPUPS
+B77-03247,Why wasn't my top-up accepted and where did that money go? At first it said it was confirmed but now I can't find it.,TOPUPS
+B77-03252,"I'm having an issue with transaction. I topped up my account and saw it went through, but that was a few days ago and the money isn't in my account any more. What's up with that?",TOPUPS
+B77-03253,Why did my money disappear when I topped up??,TOPUPS
+B77-03264,My automatic top-up was unsuccessful,TOPUPS
+B77-03279,i noticed that the funds were returned to my bank account. What happened?,TOPUPS
+B77-03287,It appears my top-ups have been canceled.,TOPUPS
+B77-03288,"Do you not accept crypto transfers from certain places? Because when I tried to do a top up the money just disappeared. Im not sure what to do or what I'm doing wrong, please help.",TOPUPS
+B77-03305,I deposited cash but it isn't showing up in my account,TOPUPS
+B77-03306,I put some cash into my account but it's not displaying that on my balance.,TOPUPS
+B77-03309,I deposited a check yesterday and im not seeing it posted yet in my account. why is that? can you look into it?,TOPUPS
+B77-03310,"I made a deposit a couple of days back it's, as of yet, not gone in! It would be ideal if you assist me with this",TOPUPS
+B77-03311,"The cheque I sent a few days ago has not been deposited yet, what is the hold up?",TOPUPS
+B77-03312,cash and check deposit has not gone thru,TOPUPS
+B77-03318,Last week I put a cash deposit into my account and it is still isn't there.,TOPUPS
+B77-03320,"I put some money in my account the other day and it's not gone in yet, can you help with this?",TOPUPS
+B77-03328,I did a cash deposit to my account but my balance is still the same. What happened?,TOPUPS
+B77-03330,Online banking is not showing my cheque or cash deposit so the balance is incorrect.,TOPUPS
+B77-03337,Where is my missing cheque I deposited?,TOPUPS
+B77-03339,My account balance doesn't reflect an update I made by cheque yesterday. Is something wrong or is the system slow?,TOPUPS
+B77-03346,I have made a recent check and cash deposit that isn't reflected in my balance.,TOPUPS
+B77-03367,Where is the cash I deposited?,TOPUPS
+B77-03368,Why is my balance still the same after a cheque deposit?,TOPUPS
+B77-03369,Why is my check still not showing up on my account? It's been a week already,TOPUPS
+B77-03375,My balance was not updated with my checque or cash deposit.,TOPUPS
+B77-03376,"Help! I'm missing money, I deposited a cheque but its not showing on my balance.",TOPUPS
+B77-03378,I made a deposit but it is not showing up in my balance.,TOPUPS
+B77-03379,I sent a cheque a few days ago and i noticed that no money has been put on my account. Can you please tell me the situation of my account?,TOPUPS
+B77-03381,my check or cash deposit has not shown up,TOPUPS
+B77-03382,Why isn't my cash deposit showing up in my account? I deposited it this morning.,TOPUPS
+B77-03394,Do you guys accept cash? Because i deposited some this morning and I can't see it in my account.,TOPUPS
+B77-03414,After trying to update my account balance yesterday by cheque it doesn't seem to working. Shouldn't the process be quicker? I need my account looked at because there appears to be a problem.,TOPUPS
+B77-03417,I put money in my account a week ago but its still not there?? What happened to my money?,TOPUPS
+B77-03419,What is going on? My balance still hasn't updated and it has been two weeks since I deposited my money!,TOPUPS
+B77-03429,The cash deposit I made this morning has not been credited to my account,TOPUPS
+B77-03433,I am still waiting for the cash to be returned from a cheque I deposited!,TOPUPS
+B77-03434,How long does it take to show a deposit I made to my balance?,TOPUPS
+B77-03446,I am still awaiting the money I put into my account this morning.,TOPUPS
+B77-03453,I sent a check into the system but still haven't received the cash yet,TOPUPS
+B77-03454,I recently deposited a cheque and cannot find the cash from it.,TOPUPS
+B77-03463,Why is it taking so long for my money to appear in my account? I have been waiting a week!,TOPUPS
+B77-03471,"I deposited a cheque, but my account balance stayed the same.",TOPUPS
+B77-03472,Why hasn't my balance been updated? I've deposited a few cheques some days ago!,TOPUPS
+B77-03473,why hasn't my cash arrived yet from my cheque?!,TOPUPS
+B77-03481,I deposited a cheque and its been days and I still haven't received the cash!!,TOPUPS
+B77-03482,"I deposited some money, but the balance has not changed.",TOPUPS
+B77-03494,They is a payment I don't recognize on my statement.,FRAUD
+B77-03496,I do not recognize the card payment.,FRAUD
+B77-03497,Hi something is going on with the app.  I see some payments I didn't make?,FRAUD
+B77-03503,my statement contains an unknown payment,FRAUD
+B77-03504,I don't recognize what this payment on my statement would be for.,FRAUD
+B77-03505,There has been a payment  in the App that has not be done by me.,FRAUD
+B77-03507,I'm checking the app and I see a payment that's not mine.,FRAUD
+B77-03508,I have a charge for something I didn't buy.,FRAUD
+B77-03513,I looked at my statement and found a payment I and found a mistake.,FRAUD
+B77-03514,A payment in my account was made by someone I don't know,FRAUD
+B77-03517,There is payment showing that I didn't do.,FRAUD
+B77-03522,There is  a charge I don't recognize.,FRAUD
+B77-03523,I'm noticing a payment/purchase at a company that I don't recognise.,FRAUD
+B77-03524,There seems to be a couple of payments listed in the app I know weren't made by me. Is there a possibility someone has access to my card? Can you find out what's going on?,FRAUD
+B77-03545,I just looked over my statement and I don't recognize the name of a card payment.,FRAUD
+B77-03549,i didnt do this charge,FRAUD
+B77-03570,There's a payment with my card that I definitely didn't create. I don't know anyone by that name.,FRAUD
+B77-03571,The App shows a fraudulent payment made on my account.,FRAUD
+B77-03574,My app shows a payment I didn't make,FRAUD
+B77-03580,Is there any way to know how the transaction got on my account?,FRAUD
+B77-03585,There is a payment in the app I did not make,FRAUD
+B77-03592,"Hello, I noticed there is a payment from my card to a business that I am not familiar with. I definitely did not make this payment.",FRAUD
+B77-03595,There are a couple payments with my card shown that I'm not responsible for. What is going on? Maybe someone has access to my account.,FRAUD
+B77-03596,There is a payment with my card which i definitely did not do.,FRAUD
+B77-03600,In the App I see a payment that is not mine.,FRAUD
+B77-03602,I didn't make this payment and it's on my app,FRAUD
+B77-03609,I see a strange payment in my account.,FRAUD
+B77-03612,There's a card payment I didn't make,FRAUD
+B77-03619,There is a strange card payment I don't recognise.,FRAUD
+B77-03624,There is a payment done with my card which i definitely did not do.Never seen that name before.,FRAUD
+B77-03625,Why is there a payment I didn't do?,FRAUD
+B77-03632,I see a payment on my statement for  a place I didn't make a purchase at.,FRAUD
+B77-03637,My statement has a payment that I do not recall making,FRAUD
+B77-03638,I think my card is being used by someone else to make purchases that I didn't authorize! I checked my account and see that there have been quite a few purchases over the last two days that I have no idea where they came from. We need to freeze my card now! And I need to find a way to get my money back.,FRAUD
+B77-03642,There's a payment in the app that I didn't authorize.,FRAUD
+B77-03644,on my statement there is a payment that I don't recognise,FRAUD
+B77-03645,I need to cancel my card.  There are a few charges from a couple days ago that I didn't make.  Can I get credit for these charges?,FRAUD
+B77-03650,There is a card payment that I'm not recognizing.,FRAUD
+B77-03660,I moved to a new city and need to change my address,ACCOUNT
+B77-03661,How can I change my address?,ACCOUNT
+B77-03665,details need to be modified,ACCOUNT
+B77-03673,I need to change my phone number.,ACCOUNT
+B77-03682,I would like to change my address.,ACCOUNT
+B77-03683,I just had a wedding and I want to take my spouses name.,ACCOUNT
+B77-03687,How do I edit my details?,ACCOUNT
+B77-03695,"Changed details is essential, what steps do I take to do so?",ACCOUNT
+B77-03704,I would like to alter my personal details.,ACCOUNT
+B77-03711,How can I edit my personal details in the app?,ACCOUNT
+B77-03714,How do I change my address ?,ACCOUNT
+B77-03715,Can I change my name?  I am not married.,ACCOUNT
+B77-03721,I got a new address and need to change my old one.,ACCOUNT
+B77-03725,I moved so I need to change my address. How do I do that?,ACCOUNT
+B77-03731,I just got married and need to change my name on the account,ACCOUNT
+B77-03733,I just got married and I need to change my name,ACCOUNT
+B77-03739,My address needs to be changed.,ACCOUNT
+B77-03740,How do I input a new address?,ACCOUNT
+B77-03743,How do I edit my personal details?,ACCOUNT
+B77-03745,How can I update my personal information after moving?,ACCOUNT
+B77-03753,I would like to edit my personal information .,ACCOUNT
+B77-03754,How do I modify my account details?,ACCOUNT
+B77-03757,I need to change my contact information.,ACCOUNT
+B77-03759,Can I edit my details?,ACCOUNT
+B77-03761,I need to change my data.,ACCOUNT
+B77-03763,Editing my personal details,ACCOUNT
+B77-03766,Where do I go to update details?,ACCOUNT
+B77-03774,Why on earth do you need so much personal id info from me?,ACCOUNT
+B77-03779,why are all my identity details required,ACCOUNT
+B77-03781,Why do you need verification for my identity?,ACCOUNT
+B77-03783,Why is identity verification required?,ACCOUNT
+B77-03785,Why are you asking so many questions about who I am,ACCOUNT
+B77-03786,which identity details are required,ACCOUNT
+B77-03791,Why does my identity need to be verified?,ACCOUNT
+B77-03795,I am not comfortable verifying my indentity.,ACCOUNT
+B77-03805,Why do I need to verify my identity?,ACCOUNT
+B77-03809,"Can I use my account now, even though my identity verification has not gone through yet?",ACCOUNT
+B77-03825,Is my account accessible even though my verification of my identity has not passed yet?,ACCOUNT
+B77-03838,Why do you need me to verify who I am?,ACCOUNT
+B77-03841,I am still waiting for verification.  Can I use my account before I am verified?,ACCOUNT
+B77-03842,I refuse to verify my identity.,ACCOUNT
+B77-03849,Why is there an identity check?,ACCOUNT
+B77-03851,I don't want to give you all my identify details.,ACCOUNT
+B77-03852,Am I supposed to verify my identity?,ACCOUNT
+B77-03861,Why am I being asked to verify my identity?,ACCOUNT
+B77-03862,Why is verifaction required for my Identity?,ACCOUNT
+B77-03863,Do you need to know my first and last name?,ACCOUNT
+B77-03864,I don't want to verify my identity,ACCOUNT
+B77-03869,Is there anyway to bypass identity verification?,ACCOUNT
+B77-03889,Why do you need all these details about my identity?,ACCOUNT
+B77-03893,Can you help me with proving my identity?,ACCOUNT
+B77-03908,My identity wasn't verified,ACCOUNT
+B77-03913,Why isn't my id verifying?,ACCOUNT
+B77-03916,I am not able to prove my identity,ACCOUNT
+B77-03917,The app failed to verify my id.,ACCOUNT
+B77-03930,My identity is unable to be verified.,ACCOUNT
+B77-03932,The app does not recognize who I am.,ACCOUNT
+B77-03935,"Hearing about your verification results from us may take anywhere from 10 minutes to approximately one hour.  If this verification has in fact, failed, double-check to make sure that your images are clear.  Also make sure that your document photos have no blur or glare. They need to be readable.  You must also be 18 years of age or older and be a resident of Switzerland or the European Economic Area to open an account.",ACCOUNT
+B77-03943,What am i missing to verify my id?,ACCOUNT
+B77-03948,The app is telling me that I am not me.,ACCOUNT
+B77-03955,"app malfunctioning, does not know its me",ACCOUNT
+B77-03961,My app says that I'm not verified.,ACCOUNT
+B77-03964,The app doesn't think it's me.,ACCOUNT
+B77-03967,Why is my identity not verified?,ACCOUNT
+B77-03990,I'm still waiting on my identity verification.,ACCOUNT
+B77-03992,Help my prove my identity.,ACCOUNT
+B77-03996,Is my PIN sent separably?,CARDS
+B77-04001,I dont have a pin,CARDS
+B77-04003,Where is my card PIN?,CARDS
+B77-04006,My pin isn't here yet,CARDS
+B77-04009,"I need my PIN, where is it?",CARDS
+B77-04016,When do I get my PIN?,CARDS
+B77-04018,Tell me about the card PIN?,CARDS
+B77-04022,I cannot see the card PIN anywhere?,CARDS
+B77-04033,Where can I find my card PIN?,CARDS
+B77-04044,I didn't get a PIN yet. What gives?,CARDS
+B77-04046,How do I set my physical card PIN?,CARDS
+B77-04053,Do i have to wait to get the pin or can i set up a pin,CARDS
+B77-04057,How do I find the PIN?,CARDS
+B77-04067,I havn't received my PIN yet.,CARDS
+B77-04068,I haven't received my PIN yet. Do I need to get it from you?,CARDS
+B77-04071,do i need to wait to get my card before getting a pin,CARDS
+B77-04073,I can't find my PIN anywhere.,CARDS
+B77-04074,I have a question regarding the PIN of the card?,CARDS
+B77-04078,can i go into my app to find my pin,CARDS
+B77-04082,Where do I find my card PIN?,CARDS
+B77-04084,Where is the PIN number found?,CARDS
+B77-04085,When do I get my card PIN?,CARDS
+B77-04093,Show me where I can see the PIN?,CARDS
+B77-04107,I'd prefer Mastercard.,CARDS
+B77-04111,Please give me both a visa and a mastercard.,CARDS
+B77-04116,"Can you send me a Mastercard, instead of a Visa?",CARDS
+B77-04117,Can I pick between Visa and Mastercard?,CARDS
+B77-04118,"I have a Visa and Mastercard, can I use these?",CARDS
+B77-04136,Am I able to get both a Visa and MasterCard from you?,CARDS
+B77-04137,Is it possible to get both a Visa and a Mastercard?,CARDS
+B77-04142,Can I choose whether I receive a Visa or a Mastercard card?,CARDS
+B77-04145,Can I get a Visa or Mastercard?,CARDS
+B77-04158,I'm wanting to get a Visa card today.,CARDS
+B77-04162,I'd like to apply for a Visa Card.,CARDS
+B77-04163,My first choice would be Mastercard.,CARDS
+B77-04166,Please help me get a Visa card.,CARDS
+B77-04178,"I prefer Visa, can I get that instead?",CARDS
+B77-04180,I anticipate getting a Visa card,CARDS
+B77-04185,I need a Visa card,CARDS
+B77-04191,Can I get both a Visa and a Mastercard from you?,CARDS
+B77-04194,can i use both visa and mastercard,CARDS
+B77-04200,"I want a Mastercard, instead.",CARDS
+B77-04204,Will I get a Visa card or Mastercard?,CARDS
+B77-04207,Can I get a Visa instead of a MasterCard?,CARDS
+B77-04213,Can I choose between Visa and Mastercard?,CARDS
+B77-04218,How do I get selected for a visa card?,CARDS
+B77-04221,I hope to get a Visa card,CARDS
+B77-04225,I would prefer a Mastercard.,CARDS
+B77-04228,Will you guys do Visa or Mastercard?,CARDS
+B77-04252,Could you tell me why my top up isn't showing in my wallet?,TOPUPS
+B77-04253,What do I do to Top up my card?,TOPUPS
+B77-04262,How do I add money to my card?,TOPUPS
+B77-04264,"I used my card to top up, but now I don't see the money in my account.",TOPUPS
+B77-04266,With my credit card i would like to transfer money.,TOPUPS
+B77-04269,Why was my card charged when topping off my balance but it's not showing up in my wallet balance?,TOPUPS
+B77-04276,How can I transfer money using my credit card?,TOPUPS
+B77-04290,My top up is not showing up in my wallet!,TOPUPS
+B77-04291,Transferring money using credit card,TOPUPS
+B77-04293,I was attempting to top up with my card but the money has vanished!,TOPUPS
+B77-04294,Can I allow other people to top up my account?,TOPUPS
+B77-04299,I don't see me 'top up' in my wallet,TOPUPS
+B77-04304,show me how to top up,TOPUPS
+B77-04314,What's the process for topping up my card?,TOPUPS
+B77-04322,My wallet is empty even though I topped it up an hour ago.,TOPUPS
+B77-04329,I have a new card. How do i top it up?,TOPUPS
+B77-04340,How many times can I use a virtual card?,CARDS
+B77-04347,Is there a limit on the number of times I can use a disposable card?,CARDS
+B77-04352,What number of transactions can i do with one disposable card?,CARDS
+B77-04353,Whats the maximum disposable virtual cards?,CARDS
+B77-04354,How limited is a virtual card?,CARDS
+B77-04366,What are the policies of disposable cards?,CARDS
+B77-04370,How many disposable virtual cards can you have?,CARDS
+B77-04371,Can you tell me the restrictions for the disposable cards?,CARDS
+B77-04382,I have to make several disposable cards per day.,CARDS
+B77-04387,What are the restrictions on the virtual cards?,CARDS
+B77-04388,How many purchases can I make with one disposable card?,CARDS
+B77-04391,What is limit of disposable cards  I can make per day?,CARDS
+B77-04399,Where can I find a list of descriptions the disposable cards have?,CARDS
+B77-04402,What stipulations do disposable cards entail?,CARDS
+B77-04408,How many active transactions can I make with a disposable card?,CARDS
+B77-04410,Are there downsides to using a disposable virtual cards?,CARDS
+B77-04412,Is there a transaction limit for a disposable card?,CARDS
+B77-04432,"For the disposable cards, what are the restrictions?",CARDS
+B77-04439,I have a disposable virtual card. Is there a limit to how many times I can use it?,CARDS
+B77-04440,Are there any places that I can't use the disposable cards at?,CARDS
+B77-04441,Is there a limit to the number of disposable cards per day?,CARDS
+B77-04461,What do I do if I detect fraudulent use on my car?,FRAUD
+B77-04462,I think my account has been hacked there are charges on there I don't recognize.,FRAUD
+B77-04463,I don't recognize some transactions.  Is someone else using it?,FRAUD
+B77-04466,card is being used by someone else,FRAUD
+B77-04469,There are strange transactions on my account.  What should I do if I think someone stole my details?,FRAUD
+B77-04475,Please tell me how you can stop unauthorized payments from being made on my card since on this bill I see that this has happened. There are transactions that I never made from a place I've never been to.,FRAUD
+B77-04480,I want to cancel my card. I think someone else is using it.,FRAUD
+B77-04492,"Someone is making transactions on my account, I think they took my card information.",FRAUD
+B77-04498,My statement shows charges for things I never purchased. Were my account details stolen?,FRAUD
+B77-04502,What should I do if I think someone stole my details and used my information to make some transactions?,FRAUD
+B77-04511,"i didnt make these transactions, i think my card details might be stolen",FRAUD
+B77-04528,Someone hacked into my cards account.,FRAUD
+B77-04530,How do I report possible fraudulent activity on my account?,FRAUD
+B77-04532,My card must have used my card as there are some transactions that I haven't done myself..,FRAUD
+B77-04540,There are fraudulent charges that I didn't make on my card. Can you please put in the safeguards necessary to stop this from happening anymore?,FRAUD
+B77-04541,The card has suffered a security breach.,FRAUD
+B77-04544,I think someone may be using my card.,FRAUD
+B77-04545,I didn't make these transactions. Is someone else using my card?,FRAUD
+B77-04548,What locations can I get money from?,CASH
+B77-04549,What ATMs take this card?,CASH
+B77-04550,Which ATM's can I use to make a withdrawal?,CASH
+B77-04563,What kind of ATMs would this card be accepted at?,CASH
+B77-04566,Do I have to use bank approved ATM's,CASH
+B77-04568,What ATMs can I use my card at?,CASH
+B77-04574,Will any ATM's decline my card?,CASH
+B77-04576,What cash stations take this card?,CASH
+B77-04577,"
+At which ATMs can I use this card?",CASH
+B77-04583,How can I find an ATM that accepts this card?,CASH
+B77-04586,What is the closest ATM?,CASH
+B77-04587,What ATMs use this card?,CASH
+B77-04593,Where is a ATM that accepts Mastercard?,CASH
+B77-04600,What's the closest place to withdraw money?,CASH
+B77-04602,Is there a Mastercard ATM nearby?,CASH
+B77-04609,Can this card be used at all ATMs?,CASH
+B77-04623,Where is a Mastercard ATM?,CASH
+B77-04624,I need to know where I can withdraw money.,CASH
+B77-04628,How do I know it is a Mastercard ATM?,CASH
+B77-04629,"ATMs, which ones will accept this card?",CASH
+B77-04649,I do not understand what this particular direct debit is ?,FRAUD
+B77-04663,There is a direct debit payment I don't recognize.,FRAUD
+B77-04676,I don't recognise a Direct Debit payment,FRAUD
+B77-04678,there is a debit i dont recognize,FRAUD
+B77-04679,There are automatic debits on my account that I did not make.,FRAUD
+B77-04680,I may need to dispute a Direct Debit payment.,FRAUD
+B77-04686,There is a direct debit transaction that I did not authorize,FRAUD
+B77-04696,There's an unauthorized direct debit in my app.,FRAUD
+B77-04705,I think I am a victim of fraud.  I noticed there was a charge on my account that I didn't do because I haven't touched my card today.  Can you please reverse the charge and refund my money?,FRAUD
+B77-04707,"Recently, a few weeks ago there was a transaction made on my account by some seller that I don't recognize. I am very certain that didn't happen  and will like for you to trace back to make sure.",FRAUD
+B77-04711,I did not make a direct debit payment as listed on my app,FRAUD
+B77-04714,I don't know where this debit transaction on my statement came from.,FRAUD
+B77-04716,The app is showing a direct debit payment that I never made,FRAUD
+B77-04743,"I just went through a old statement and noticed that a very large payment went through and i did not make it. It was from a few months ago, can I still dispute the payment?",FRAUD
+B77-04747,I see a charge for a direct debit that was not me.,FRAUD
+B77-04749,There is a potentially fraudulent direct debit on my account.,FRAUD
+B77-04751,Help!  In the app there is a direct debit that I don't remember.,FRAUD
+B77-04757,"On my app I can see that a direct debit payment that I didn't do, appears.",FRAUD
+B77-04759,Unusual direct deposit,FRAUD
+B77-04761,People are using my debit card - help!,FRAUD
+B77-04766,I have an unknown charge.,FRAUD
+B77-04772,I have a direct debit I didn't make,FRAUD
+B77-04789,I see a direct debit transaction in the app that is not mine,FRAUD
+B77-04792,Why is there a direct debit fee in the App when I didn't do it?,FRAUD
+B77-04796,There was a direct debit transaction I have don't think should be there.,FRAUD
+B77-04809,I checked my account and see that funds were deducted from a seller I didn't approve of. Can you help me understand?,FRAUD
+B77-04818,I can't recall my password.,ACCOUNT
+B77-04826,I can't remember my passcode.,ACCOUNT
+B77-04829,The passcode isn't working for me.,ACCOUNT
+B77-04840,How do I reset my passcode?,ACCOUNT
+B77-04846,I happened to forget my passcode,ACCOUNT
+B77-04847,"what is going on, i have entered my passcode and its not working",ACCOUNT
+B77-04851,I can't find my code,ACCOUNT
+B77-04857,"I used to know my password, but not anymore.",ACCOUNT
+B77-04858,I've forgotten my passcode. Can I reset?,ACCOUNT
+B77-04859,I am entering my passcode but getting an error.,ACCOUNT
+B77-04861,Where can I get a new passcode?,ACCOUNT
+B77-04872,I don't have a password.,ACCOUNT
+B77-04873,Where do I go to reset my passcode?,ACCOUNT
+B77-04884,Can you tell me my code to get into the app?,ACCOUNT
+B77-04886,What should I do if my passcode won't work?,ACCOUNT
+B77-04890,Lost password,ACCOUNT
+B77-04891,"I'm locked out of my account as I can't remember my code, what do I do now?",ACCOUNT
+B77-04892,"Disaster, I've totally forgotten my passcode, can you help me?",ACCOUNT
+B77-04893,"I want to reset my passcode, how can I do that?",ACCOUNT
+B77-04897,I've forgotten my app passcode completely.,ACCOUNT
+B77-04901,Instruct me how to reset the passcode.,ACCOUNT
+B77-04905,How do I get the passcode reset?,ACCOUNT
+B77-04907,I don't have my passcode to access the app.,ACCOUNT
+B77-04921,Why was I declined when I tried to get my money?,CASH
+B77-04926,Why won't cash come out of the ATM?,CASH
+B77-04927,My withdrawals were going smooth until I got declined today. What is going on?,CASH
+B77-04949,The ATM keeps declining my card! I tried two different ATMs already can you please check if everything is alright with my account??,CASH
+B77-04968,A withdraw I tried to make at the ATM was declined I don't know why.,CASH
+B77-04975,Is my card actually working? It's the first time I tried using it,CASH
+B77-04979,I can't get cash from the ATM!,CASH
+B77-04982,Has my account been frozen?  I tried to use my card but the ATM would not dispense cash.,CASH
+B77-05003,I could not get the ATM to work,CASH
+B77-05008,Can you please tell me why I cant get money from the ATM?,CASH
+B77-05010,"Hello, is there any way to double check my card? I have never had issues with withdraws in the past, but this morning on the way to work it was unexpectedly declined.",CASH
+B77-05024,I'm not able to withdraw money from the ATM but I'm not sure why.,CASH
+B77-05030,My card doesn't work. I can't get cash out at an ATM,CASH
+B77-05031,Why am I not able to withdraw cash from this ATM?,CASH
+B77-05033,The atm wouldn't give out cash,CASH
+B77-05037,What was the cause for my card to be declined?,CASH
+B77-05038,The ATM cancelled a transaction on me when I was trying to get some cash out.,CASH
+B77-05053,I tired to get cash in the ATM but it was cancelled,CASH
+B77-05057,I can't get any money from my account.,CASH
+B77-05061,Why was my atm withdrawl declined,CASH
+B77-05066,I just had my card get declined at the ATM! I need to get money out but I am unable to.  Why has this happened?,CASH
+B77-05072,Why am I having trouble withdrawing cash?,CASH
+B77-05078,I might need a new card because it's not working at any of the ATMs. I don't think ive used all my money. Why is it doing this?,CASH
+B77-05079,"Please check my Card. As Withdrawal was working fine so far, but this morning suddenly got declined. Can you please check the problem?",CASH
+B77-05080,"I tried to withdraw some funds from my card, but was declined. How can I get my money?",CASH
+B77-05081,I can't get the ATM to give me any cash,CASH
+B77-05092,how come i was declined,CASH
+B77-05097,There is a payment that I made that hasn't gone through yet.,CHARGES
+B77-05101,Why is my payment in pending status?,CHARGES
+B77-05105,I made a card payment which is showing me pending.,CHARGES
+B77-05129,A card payment on my account is shown as pending.,CHARGES
+B77-05130,Why is their a charge pending on my card still?,CHARGES
+B77-05136,What's taking so long for this payment to go through?,CHARGES
+B77-05147,How long does a payment show as pending before i should worry about it?,CHARGES
+B77-05152,"My card payment is showing up as pending for a very long time, what's going on with that, it should be going through at some point?",CHARGES
+B77-05154,There is a payment that has not processed.,CHARGES
+B77-05156,I need to find out why my pending payment hasn't gone through.,CHARGES
+B77-05171,My purchase from this morning still is pending.,CHARGES
+B77-05173,One of my card payments looks like it's stuck but I have made the payment days ago. How long until the payment will be applied to my account?,CHARGES
+B77-05174,I don't know what pending transaction means.,CHARGES
+B77-05176,It says pending status for my payment. Why?,CHARGES
+B77-05184,My card payment has been on pending forever. What is the problem? It should have gone through at some time by now.,CHARGES
+B77-05189,"I made a purchase this morning, and it is showing as pending.",CHARGES
+B77-05195,I got some items this morning but the payment says pending,CHARGES
+B77-05196,Why is the payment I made still pending?,CHARGES
+B77-05201,I made a payment but it's still pending,CHARGES
+B77-05212,why do I have a pending payment?,CHARGES
+B77-05213,How long does it actually take for a card payment to go through? There's one stuck since a couple of days already that doesn't seem to move,CHARGES
+B77-05216,"I have made a payment by my card, and its still pending since a long time. Could you please tell me when it will process.",CHARGES
+B77-05219,I have a payment that is still pending,CHARGES
+B77-05220,I bought something this morning and the payment is still pending,CHARGES
+B77-05223,It's been a few days since I've tried to pay a seller but the funds aren't going through. What is happening?,CHARGES
+B77-05227,What is the meaning of a pending payment?,CHARGES
+B77-05234,How long does it take for a payment to change from pending?,CHARGES
+B77-05239,What is the pending payment on my card about?,CHARGES
+B77-05243,"Is there something wrong with my card payment? It's been pending a really, really long time.",CHARGES
+B77-05251,How long will my payment be pending?,CHARGES
+B77-05252,"My phone was stolen, what should I do first?",FRAUD
+B77-05254,"I lost my phone, what should I do?",FRAUD
+B77-05257,My phone was stolen! What do I need to do?,FRAUD
+B77-05258,Can I use the app without my phone?,FRAUD
+B77-05260,"Someone stole my phone, what is my next step?",FRAUD
+B77-05265,I can't find my phone and I'm worried someone is going to use it,FRAUD
+B77-05268,I can't use the app because I got mugged yesterday and they took everything. Please help.,FRAUD
+B77-05272,What do I do if my phone is stolen?,FRAUD
+B77-05278,Please help!  I was mugged and everything stolen.  What do I do to stop them from accessing my account?,FRAUD
+B77-05284,I lost my phone. Can I use my card without the app?,FRAUD
+B77-05296,I lost my phone. What do I need to do?,FRAUD
+B77-05309,My phone has been stolen.  How can I make sure no one uses my account from it?,FRAUD
+B77-05320,"I no longer have my phone, what should I do?",FRAUD
+B77-05327,What do I do if I cannot access the app?,FRAUD
+B77-05334,Can I still access the app even though my phone was stolen?,FRAUD
+B77-05335,What do I do to lock my phone after losing it so my account isn't accessed,FRAUD
+B77-05337,"I cannot get to my app, what should I do?",FRAUD
+B77-05338,Yesterday my phone was stolen from me :( What do i need to do about it?,FRAUD
+B77-05345,What should I do if I lost my phone?,FRAUD
+B77-05349,My phone is missing.,FRAUD
+B77-05352,How do I use my card if I lost my phone?,FRAUD
+B77-05357,"If I lost my phone at the hotel, can I still use the app?",FRAUD
+B77-05363,What do I do if my smart phone was stolen?,FRAUD
+B77-05368,Everything was stolen from me.  I can't use the app.  Please advise.,FRAUD
+B77-05372,"phone is at a hotel, can i still use app",FRAUD
+B77-05373,How long does it take to get a refund on something I bought?,CHARGES
+B77-05375,Can i cancel this purchase?,CHARGES
+B77-05385,"I need a refund and cancel a transaction on an item I purchased and i need it as soon as possible, please!",CHARGES
+B77-05390,I am quite aggravated that I ordered online almost a month ago and I never got my package and I paid for it. I would really appreciate it if I could get a full refund back now.,CHARGES
+B77-05394,I've changed my mind on an item.  How do I get a refund?,CHARGES
+B77-05396,How do I get a refund for something I bought?,CHARGES
+B77-05400,I just bought an item and changed my mind.  I have not received it yet how can I get refunded.  Thank you.,CHARGES
+B77-05404,I want a refund on the things i bought,CHARGES
+B77-05413,I would like to cancel my order.,CHARGES
+B77-05419,Is it possible to get a refund?,CHARGES
+B77-05422,Can I get an item refunded?,CHARGES
+B77-05427,Can you please assist on my item that needs to be refunded?,CHARGES
+B77-05432,"Hey, I ordered a thing but changed my mind and want a refund on it. Since I haven't received the thing, would you just go ahead and cancel the payment for me?",CHARGES
+B77-05433,Can I have my money refunded for an item,CHARGES
+B77-05438,"Hi need your help for getting the refund or cancel the payment of an item, i have ordered but still have not received it.",CHARGES
+B77-05441,Am I able to get a refund for a purchase?,CHARGES
+B77-05454,I would like to receive a refund for something I bought.,CHARGES
+B77-05469,I'm going to cancel a purchase.,CHARGES
+B77-05485,"I need to refund my item, can you please help?",CHARGES
+B77-05498,I need my purchase cancelled.,CHARGES
+B77-05508,"Hello, I have recently made a purchase and have decided to cancel my purchase. Is there any way that you can cancel that transaction for me so I can get the money back? It's very important.",CHARGES
+B77-05510,I bought something and now I want a refund.,CHARGES
+B77-05524,Is it possible to refund an item?,CHARGES
+B77-05525,I just bought an item and would like to stop payment can you tell me if the item has been sent yet?,CHARGES
+B77-05532,"Hello, i'd like to inform you of an issue i'm currently experiencing. The goods i have ordered from your website have still not arrived yet; it has been over 3 weeks. I would like to be issued a refund swiftly and be redirected to more competent people. Thank you for your assistance.",CHARGES
+B77-05533,What is the return policy?,CHARGES
+B77-05535,Can I get a refund?,CHARGES
+B77-05540,How do I receive a refund for my item?,CHARGES
+B77-05543,Why was my transfer request decline?,TRANSFERS
+B77-05568,How do I make my transfer go through,TRANSFERS
+B77-05571,I tried to buy something online yesterday but it kept saying declined. Tried another time today but same thing happened. What's Broken?,TRANSFERS
+B77-05578,"It seems you keep declining my transfers. Before, it's always worked very well.Just now when I tried to buy something the card was declined. I tried more than once and it was the same thing each time.",TRANSFERS
+B77-05589,How can I check for an unsupported merchant for my transfer request?,TRANSFERS
+B77-05592,Shopping on line I was declined when trying to buy something.,TRANSFERS
+B77-05593,How come my transfer got declined,TRANSFERS
+B77-05611,I tried to transfer but it was declined,TRANSFERS
+B77-05613,Help me figure out why my transfer was declined,TRANSFERS
+B77-05616,I got a message that my transfer was declined.,TRANSFERS
+B77-05617,My transfer was declined. What might the reason be?,TRANSFERS
+B77-05621,how come my transfer declined,TRANSFERS
+B77-05623,I tried to buy something online yesterday and was told declined. I got the same error today after trying again. What is the problem?,TRANSFERS
+B77-05629,My transfer has been declined.,TRANSFERS
+B77-05630,I wanted to know why my transaction didn't go through.,TRANSFERS
+B77-05632,I received a decline message on a transfer,TRANSFERS
+B77-05636,Why are my transfers being declined? It normally works but now it's declining my card. I've tried it a few times but it's still not working.,TRANSFERS
+B77-05643,I tried to buy something online yesterday but it kept saying declined. Tried again today but same thing happened. What's wrong?,TRANSFERS
+B77-05645,I have tried a couple of times to make a purchase and my card keeps getting declined. Why do you keep denying my transfers? I have already tried a couple of times and it's not working.,TRANSFERS
+B77-05647,Why would my transfer result in a decline message?,TRANSFERS
+B77-05651,Why would you cancel my transfer?,TRANSFERS
+B77-05653,Why does my card continually get declined? I thought I had enough money in there but I've tried several times now and it still isn't working.,TRANSFERS
+B77-05654,"please help me with this transfer, for some reason i can't transfer to a cryptocurency account",TRANSFERS
+B77-05656,I just noticed my transfer was declined and I don't know why. Can you help me?,TRANSFERS
+B77-05657,I have been trying to make a transfer and it won't go through. I have checked all the receipts and its all correct but still won't let me do it.,TRANSFERS
+B77-05663,"i have tried everything to complete a transfer but can't, what should i do next",TRANSFERS
+B77-05665,"Hi, Yesterdays i was unable to do online shopping as it was getting declined. Today I am facing the same issue. Please help me in this respect.",TRANSFERS
+B77-05673,I have a problem with my account. I tried to transfer some funds and the message came back declined. Can you help me?,TRANSFERS
+B77-05674,Please explain why my transfer attempt was declined. Thank you.,TRANSFERS
+B77-05684,when will I get my refund?,CHARGES
+B77-05685,They said I would get a refund but I don't see it on my statement.,CHARGES
+B77-05706,The refund isn't appearing in my account,CHARGES
+B77-05710,"I requested a refund from a merchant several days ago, but don't see anything showing up in my account yet.  Can you check on your end to see if the money has reached you guys?",CHARGES
+B77-05715,Transaction refund missing from my statement.,CHARGES
+B77-05717,I've been waiting for a refund where is it?,CHARGES
+B77-05724,Why hasn't my refund been appiled to my account?,CHARGES
+B77-05726,My refund is not showing.,CHARGES
+B77-05733,I did all that was asked of me and I am rather frustrated. I don't understand why you just won't credit me my money back. I have contacted the seller and nothing has been done. It's been a week!,CHARGES
+B77-05741,I'm supposed to have a refund but it isn't there,CHARGES
+B77-05747,Please update me on whether you have received the funds for the refund of the large purchase I made recently. I have requested this from the merchant days ago but still haven't got anything.,CHARGES
+B77-05749,"I have received my statement but I do not see my refund, why is that?",CHARGES
+B77-05753,when should I receive my refund,CHARGES
+B77-05769,I was supposed to get a refund but I do not see it.,CHARGES
+B77-05773,"Would you please tell me the status of my refund request for a large purchase I made not long ago? I contacted the merchant nearly a week ago, but haven't received it.",CHARGES
+B77-05775,I requested a refund but can't see it.,CHARGES
+B77-05778,Can I check my recent refund in my statement?,CHARGES
+B77-05787,I cannot view the refunded amount in my account.,CHARGES
+B77-05790,My refund has not shown up in my account.   Where is it?,CHARGES
+B77-05793,I keep checking my statements but no progress.I requested a refund but seems it's not reaching my account for some reason. Can you please help me get the money back from the seller for me,CHARGES
+B77-05799,A refund for a recent return has not arrived on my card.,CHARGES
+B77-05810,Why did I not get my refund yet?,CHARGES
+B77-05815,Are the funds I requested from a merchant a few days ago in my account? I do not see them.,CHARGES
+B77-05821,"I am waiting on this refund, hurry up.",CHARGES
+B77-05824,Why can't I see my refund in my statement?,CHARGES
+B77-05825,Where is the refund on my statement?,CHARGES
+B77-05832,When will I be able to see my refund?,CHARGES
+B77-05835,Still waiting on my refund...,CHARGES
+B77-05837,I'm not sure why my card didn't work,CARDS
+B77-05839,Do you know why my card payment has been declined?,CARDS
+B77-05840,Why isn't my card working? I was pumped to use my new card but it keeps getting declined. Help please.,CARDS
+B77-05845,I was just shopping online for some tickets and the payment was declined by you.  Why has this happened?  I am certain I have the right amount of funds in my account.,CARDS
+B77-05848,The card payment I attempted to make failed.,CARDS
+B77-05850,I went to use my new card today and the card was repeatedly declined. I would really like to use this card and need to know what to do about it.,CARDS
+B77-05856,Can you tell me why my card is not working? I keep trying to use it but it keeps rejecting my payment. I am being careful and entering the info correctly but it still happens.,CARDS
+B77-05859,How do I check to see why my card payment was declined?,CARDS
+B77-05865,Why are all my card payments being declined?,CARDS
+B77-05867,Why is my payment declined? It looked like everything worked ok and my account was fine.,CARDS
+B77-05878,My card payment didn't work,CARDS
+B77-05881,I tried to make a purchase in the store but my card was declined.,CARDS
+B77-05886,Explain why my card payment wouldn't go through.,CARDS
+B77-05894,The store card reader would not accept my card.,CARDS
+B77-05897,my payment was rejected,CARDS
+B77-05901,"my card payment has been declined, do you know why?",CARDS
+B77-05907,Why has my card declined,CARDS
+B77-05914,I've tried using my card multiple times and it keeps getting declined.,CARDS
+B77-05920,Why does is payment not going through? Did my account get frozen or some other issue I don't know about. What can I do to fix this problem?,CARDS
+B77-05936,Why would a card payment be declined?,CARDS
+B77-05940,Why has my card been declined?  whats the deal?,CARDS
+B77-05947,"I'm not sure why my payment has been declined? Please tell me why, I thought it was all good.",CARDS
+B77-05948,My payment has been declined several times.  Can you help me?,CARDS
+B77-05949,I had a decline on my card. Why?,CARDS
+B77-05950,When I tried to pay in a store my card din't work,CARDS
+B77-05952,My payment was declined,CARDS
+B77-05960,My card did not go through in a shop,CARDS
+B77-05964,The card payment I made didn't work.,CARDS
+B77-05967,My card payment has failed.,CARDS
+B77-05973,My card payment wasn't declined,CARDS
+B77-05977,I had a card payment that was declined.  Why?,CARDS
+B77-05980,Can you please advise if there is something wrong with my card? I have had multiple rejections and do not know the reason. Thanks!,CARDS
+B77-05984,I tried to used my card in a shop and the transaction was declined.,CARDS
+B77-05989,Tell me why my card payment was declined.,CARDS
+B77-06010,Why is my transfer still pending?,TRANSFERS
+B77-06013,"I'm hoping you can answer my question about a pending transfer that I've had for a while now.  I know that all of the account details are correct, so why is it taking so long to go through?",TRANSFERS
+B77-06016,"I haven't received my transfer funds yet, where are they?",TRANSFERS
+B77-06019,Why is my transfer pending?,TRANSFERS
+B77-06027,My transfer is still pending,TRANSFERS
+B77-06028,Will my transfer be done soon?,TRANSFERS
+B77-06033,The transfer was accepted but now it's stuck on pending. When will it go through?,TRANSFERS
+B77-06038,How long is the wait for a money transfer to post?,TRANSFERS
+B77-06041,why have I got a pending transfer? I'm confused!!,TRANSFERS
+B77-06047,"I've been waiting for a pending transfer to go through for a while now, and don't see any reason why I've been waiting this long.  I know that I have the correct account details, so that isn't the problem.",TRANSFERS
+B77-06052,Why isn't my pending transfer finished?,TRANSFERS
+B77-06064,My transfer is stuck pending? How do we fix it to it goes through?,TRANSFERS
+B77-06065,What is the reason why the transfer shows as pending?,TRANSFERS
+B77-06070,I have a transfer that is pending.,TRANSFERS
+B77-06078,Why does it show that my transfer is still pending?,TRANSFERS
+B77-06079,Can you tell me when my money transfer will go through,TRANSFERS
+B77-06081,How long will a transfer be pending for?,TRANSFERS
+B77-06083,I have a trasnger that is pending and wondered about it.,TRANSFERS
+B77-06086,I am still waiting for a money transfer to appear.,TRANSFERS
+B77-06090,I did a transfer but it is still pending.,TRANSFERS
+B77-06092,I am having to wait for my transfer to be fully processed. It seems to be taking a very long time in the pending phase. What is the normal turn around time that I can expect to see it completed?,TRANSFERS
+B77-06096,Why does my transfer still say it is pending?,TRANSFERS
+B77-06102,How long do I wait for a transfer to take?,TRANSFERS
+B77-06121,"Hi, I'm trying to transfer money from one country to another, but it's taking a long time! All the account information is right, so why is it taking so long?",TRANSFERS
+B77-06123,I have a pending money transfer,TRANSFERS
+B77-06141,How do I discontinue my account?,ACCOUNT
+B77-06154,I want to shut down my account as soon as possible.,ACCOUNT
+B77-06157,I want to close my account due to poor customer service.,ACCOUNT
+B77-06161,How do I delete my account now,ACCOUNT
+B77-06162,I want to cancel my account.,ACCOUNT
+B77-06174,I want to stop my account,ACCOUNT
+B77-06175,Please delete my account immediately.,ACCOUNT
+B77-06177,This place has been too much work so I'd just like to close out my account & be done.,ACCOUNT
+B77-06190,Your company is lame. Shut down all my account services right now.,ACCOUNT
+B77-06191,I am not satisfied with your company.  Close my account.,ACCOUNT
+B77-06195,I'm not happy with the services I'm getting with this company. Can you please delete my account?,ACCOUNT
+B77-06197,Delete all of my account information and my account right now.,ACCOUNT
+B77-06201,Can you close my account please?,ACCOUNT
+B77-06205,"I don't want this account anymore, how do I delete it?",ACCOUNT
+B77-06219,I would like to delete my account. I'm not happy with the service you're providing,ACCOUNT
+B77-06223,I am looking to delete my account. I'm not happy with the service provided by you.,ACCOUNT
+B77-06228,I want to deactivate my account.,ACCOUNT
+B77-06241,"I am dissatisfied, I would like to close my account.",ACCOUNT
+B77-06248,An ATM machine didn't give me back my card.,CASH
+B77-06255,I didn't get my card back from the ATM.,CASH
+B77-06258,The ATM stole my card!,CASH
+B77-06260,The ATM took my card.,CASH
+B77-06266,What should I do since my card is trapped in the ATM?,CASH
+B77-06282,My card is stuck inside the ATM.,CASH
+B77-06283,The bank machine didn't give my card back how do I get a new one fast?,CASH
+B77-06292,how can the money machine keep my card what do i need to do?,CASH
+B77-06300,The ATM ate my card; how do I get a new one?,CASH
+B77-06301,How do I get my card back after the ATM swallowed it.,CASH
+B77-06306,What should I do with my stuck ATM?,CASH
+B77-06314,"I only made one transaction at this place, but it's appearing multiple times.",CHARGES
+B77-06319,"My transaction history is looking a little off. I have been charged twice for multiple different purchases, and would like to have those duplicate charges refunded.",CHARGES
+B77-06322,"I was charged twice for a restaurant, can you take the second charge off?",CHARGES
+B77-06329,I have a transaction showing multiple times.,CHARGES
+B77-06332,I was double charged at a restaurant can you take the second charge off?,CHARGES
+B77-06337,I have two of the same charges on my account!,CHARGES
+B77-06341,I have been charged twice this week for a couple of things on my card. Can you please check this out for me and return the double charged items back?,CHARGES
+B77-06343,I think I got charged twice for the same thing,CHARGES
+B77-06344,It looks like I was charged twice for a single transaction,CHARGES
+B77-06352,"Looks like my card payment was duplicated after all. I went to pay at the store earlier, got declined once, second time it works. App still stays pending for one of the payments. Can you please remove one of them as it's wrong and clearly was declined?",CHARGES
+B77-06370,I was charged several times for something,CHARGES
+B77-06379,I got charged twice with a duplicate card. How do I resolve this?,CHARGES
+B77-06395,I was charged two times for the same thing.,CHARGES
+B77-06397,Can you help me? I have a duplicate transaction on my account and I don't understand why.,CHARGES
+B77-06402,Will the duplicated payment be refunded?,CHARGES
+B77-06406,Why was I charged twice?,CHARGES
+B77-06407,I was charged multiple times for one purchase,CHARGES
+B77-06410,Please delete the duplicate payment that was made to my account. One payment is still pending and I do not want to pay twice.,CHARGES
+B77-06419,"I got double charged from something, what can I do?",CHARGES
+B77-06420,"Hi, I checked my transactions and saw that I was charged twice during a restaurant visit. I would like to get my money back.",CHARGES
+B77-06425,There is a duplicate payment on my card. Why?,CHARGES
+B77-06432,It appears as though my card payment was duplicated. I paid at the store earlier today. The first time it was declined and the second time it worked. The app is still showing one of the payments to be pending. Please take one of these off because clearly the first was declined and is not correct.,CHARGES
+B77-06433,What do I do if a transaction shows up twice?,CHARGES
+B77-06436,I got charged in double and want a refund,CHARGES
+B77-06441,I have been charged for one thing two times.,CHARGES
+B77-06442,How come there is a duplicate charge on my card?,CHARGES
+B77-06447,I was double-charged for a transaction,CHARGES
+B77-06449,My bill shows the same charge more than once,CHARGES
+B77-06451,A transaction posted twice to my account.,CHARGES
+B77-06474,I have been charged twice for the same thing!,CHARGES
+B77-06478,Why is there are there two of the same transaction?,CHARGES
+B77-06480,I have have multiple charges for one transaction.,CHARGES
+B77-06483,Where did my money come from?,ACCOUNT
+B77-06485,What are the sources for the funds in my account?,ACCOUNT
+B77-06488,Can I trace where my funds came from?,ACCOUNT
+B77-06494,Can you tell me where my readily available cash has come from?,ACCOUNT
+B77-06495,I would like to know where my source of funds came from.,ACCOUNT
+B77-06497,where to i get my funds from?,ACCOUNT
+B77-06499,What information do I need to see my source of money?,ACCOUNT
+B77-06500,How will I know where my funds are coming from?,ACCOUNT
+B77-06502,Is there a way to view the history on where my funds came from?,ACCOUNT
+B77-06511,Is there a way for me to check my balance?,ACCOUNT
+B77-06520,"my money, where is it coming from?",ACCOUNT
+B77-06523,help me find where this money came from,ACCOUNT
+B77-06527,How do I verify my source of funds?,ACCOUNT
+B77-06528,I want to know where my money comes from.,ACCOUNT
+B77-06533,Are there steps to see where my funds come from?,ACCOUNT
+B77-06534,I would like to verify my source of funds.,ACCOUNT
+B77-06536,Can I see where my money is being transferred from?,ACCOUNT
+B77-06537,I would like to know how to work out where my funds came from?,ACCOUNT
+B77-06539,Is there a way to tell where the money came from?,ACCOUNT
+B77-06541,How do I know where my money comes from?,ACCOUNT
+B77-06542,How can I find the source for my available funds and money?,ACCOUNT
+B77-06544,My funds must be verified,ACCOUNT
+B77-06549,Can I see my available money?,ACCOUNT
+B77-06553,I must verify the source of my funds,ACCOUNT
+B77-06556,Is there a way to lookup where funds came from?,ACCOUNT
+B77-06560,How can I receive verification for the source of my funds?,ACCOUNT
+B77-06561,where is this money from,ACCOUNT
+B77-06562,How can I tell the source for my available funds?,ACCOUNT
+B77-06565,I require verification of my source of funds.,ACCOUNT
+B77-06566,Where do my fund come from?,ACCOUNT
+B77-06568,where can i see money source?,ACCOUNT
+B77-06569,where did my funds come from?,ACCOUNT
+B77-06574,Show me the source of my money.,ACCOUNT
+B77-06588,I'd like to know where my funds come from.,ACCOUNT
+B77-06591,How can I verify my source of funds?,ACCOUNT
+B77-06603,Does a US transfer take long,TRANSFERS
+B77-06607,When will my transfer post to my account?,TRANSFERS
+B77-06609,How many days do I have to wait for the transfer to reach my account?,TRANSFERS
+B77-06619,How long will a transfer from Europe take?,TRANSFERS
+B77-06620,There is an urgent thing that I need to transfer from China. Approximately how long will it take?,TRANSFERS
+B77-06626,"I have been waiting for my transfer, shouldn't it be here already?",TRANSFERS
+B77-06639,"I'm waiting for a transfer from the US, how much longer?",TRANSFERS
+B77-06649,When can I expect money to be transferred to my account?,TRANSFERS
+B77-06650,"How long does it take to transfer from china? Is there a way to transfer it quickly, I need it urgently?",TRANSFERS
+B77-06653,I need a quick transfer from China.  How long would that take?,TRANSFERS
+B77-06657,"I need to transfer something from China, How long will it take?",TRANSFERS
+B77-06658,It's been a couple days how much longer do I have to wait for my transfer?,TRANSFERS
+B77-06660,How long do European transfers take?,TRANSFERS
+B77-06661,Why hasn't the transfer shown up in my account yet?,TRANSFERS
+B77-06662,When will the money from a transfer be made available on my account?,TRANSFERS
+B77-06669,"I need to make a transfer from Europe, how many days does this take?",TRANSFERS
+B77-06670,What is the longest a US transfer should take to appear in my account?,TRANSFERS
+B77-06671,I need to urgently transfer something from China. How long will it approximately take?,TRANSFERS
+B77-06674,When will my transfer from the US get here?,TRANSFERS
+B77-06675,"I transferred money from the US, How long does it take?",TRANSFERS
+B77-06676,"I need some money transferred ASAP, how long does the process take?",TRANSFERS
+B77-06677,How long will a transfer take from Europe?,TRANSFERS
+B77-06678,When can I expect my transfer to reach my account?,TRANSFERS
+B77-06679,What is the estimated wait time on a US transfer into my account?,TRANSFERS
+B77-06692,How long will it take to transfer from europe?,TRANSFERS
+B77-06693,how long does it take for a transfer from Europe to go through?,TRANSFERS
+B77-06696,"I'm having money transferred from Europe, how long will this take?",TRANSFERS
+B77-06697,When will my money be in my account?,TRANSFERS
+B77-06700,When will I receive a transfer from europe?,TRANSFERS
+B77-06702,Can I transfer something urgently from China? How long does it take?,TRANSFERS
+B77-06704,What's the transfer time from Europe?,TRANSFERS
+B77-06720,How long does a transfer transaction take?,TRANSFERS
+B77-06734,I made a payment and it was reverted and wanted to know why?,CHARGES
+B77-06736,The app reverted the payment I made.,CHARGES
+B77-06738,I bought something and already paid for it but now I don't see it.,CHARGES
+B77-06751,I was refunded the money for something I bought already.,CHARGES
+B77-06762,I believe my card payment were reverted,CHARGES
+B77-06764,Under what condition will my payment revert?,CHARGES
+B77-06766,What should I do if my card payment was cancelled?,CHARGES
+B77-06769,I had a payment reverted and would like to figure out why.,CHARGES
+B77-06770,"I just checked and my payment was cancelled, why?",CHARGES
+B77-06773,Seems like my card payment has been cancelled,CHARGES
+B77-06779,I cancelled my card payment,CHARGES
+B77-06790,Why was a payment I made reverted?,CHARGES
+B77-06798,Why was a payment cancelled on my account?,CHARGES
+B77-06803,I made a payment but the app gave the money back.,CHARGES
+B77-06806,I think a card payment I made was cancelled.,CHARGES
+B77-06814,"Hi, I am trying to buy something online, but i think there is some issue in my card. As payment is reverted. Please help me in this as i am facing the same issue from last two weeks.",CHARGES
+B77-06816,My card payment's cancelled,CHARGES
+B77-06819,Why did my payment go back to my account when I bought something?,CHARGES
+B77-06820,Why is my card payment cancelled?,CHARGES
+B77-06834,Can you tell me why my card payment was cancelled?,CHARGES
+B77-06843,My card payment was cancelled.  Why?,CHARGES
+B77-06844,"I seem to have a problem here, I bought something about a 2 weeks ago and just now received the payment back into my account and I've already received the item. Can you tell me what is going on here?",CHARGES
+B77-06851,why was my payment reverted on the app,CHARGES
+B77-06855,What happens if my card payment is cancelled?,CHARGES
+B77-06857,What happens if a merchant doesn't accept  you payment?,CHARGES
+B77-06876,I am not able to purchase anything online! I have been using my card on multiple sites over a period of two weeks and none of the payments have gone through. Why is this happening?,CHARGES
+B77-06879,My payment was stopped,CHARGES
+B77-06885,What are the steps to change my PIN to something else?,CARDS
+B77-06905,Can I change my pin at an atm?,CARDS
+B77-06908,I want to choose a new PIN.,CARDS
+B77-06917,Which countries can I change my PIN in?,CARDS
+B77-06920,Can I change my PIN at a nearby ATM when in Spain? I think someone saw my PIN and I need to change it but am on vacation.,CARDS
+B77-06924,I am on vacation in Spain and need to change my pin.,CARDS
+B77-06936,How do I change the PIN?,CARDS
+B77-06937,Where can I change my PIN?,CARDS
+B77-06943,Is going to a bank only way to change my PIN?,CARDS
+B77-06950,How do I change my card PIN?,CARDS
+B77-06951,"While on vacation in Spain I think someone saw my PIN and I now need to change it, can I do this at an ATM in Spain?",CARDS
+B77-06958,At what cash machines can I change my PIN?,CARDS
+B77-06967,May I change my PIN?,CARDS
+B77-06968,Please help me change my PIN.,CARDS
+B77-06971,How do I change my PIN abroad?,CARDS
+B77-06973,How can I change my old pin to a new one?,CARDS
+B77-06978,Tell me how to setup a new PIN.,CARDS
+B77-06985,"
+Which cash machines will allow me to change my PIN?",CARDS
+B77-06990,Can I change my PIN if I want to?,CARDS
+B77-06999,Can I change my PIN on holiday?,CARDS
+B77-07000,What is the process to change my PIN?,CARDS
+B77-07004,What do I have to do to change my pin?,CARDS
+B77-07005,Can I change my pin number at a cash machine?,CARDS
+B77-07009,What are the reasons a beneficiary would be denied?,TRANSFERS
+B77-07015,I tried transferring to an account but it won't let me.,TRANSFERS
+B77-07017,My transfer to an account failed.,TRANSFERS
+B77-07018,Why is my beneficiary not allowed?,TRANSFERS
+B77-07025,Why can't my beneficiary access my account?,TRANSFERS
+B77-07032,"For some reason, I'm unable to transfer funds.",TRANSFERS
+B77-07035,Why am I not allowed to transfer money to my cryptocurrency exchange?,TRANSFERS
+B77-07050,My account transfer was not cleared.,TRANSFERS
+B77-07051,"I am getting an error stating my transfer is not possible while transferring money. Let me know the issue as its the first time i am getting error, earlier it used to work.",TRANSFERS
+B77-07054,why is a transfer to beneficiary not possible?,TRANSFERS
+B77-07061,why didnt my account allow a transfer,TRANSFERS
+B77-07068,i tried to transfer cryptocurrency into my account but was denied,TRANSFERS
+B77-07074,Why can't I transfer money to a beneficiery?,TRANSFERS
+B77-07076,Why didn't my transfer to a beneficiary happen?,TRANSFERS
+B77-07077,A transfer was not allowed to an account.,TRANSFERS
+B77-07078,Why can't I use this beneficiary?,TRANSFERS
+B77-07083,"This is frustrating, I'm at work and my transfers are not going through. I keep getting an error message, I do not have time for this.",TRANSFERS
+B77-07095,the transfer to an account wasn't allowed is there any other way for me to do it,TRANSFERS
+B77-07096,I was unable to transfer money to a beneficiary.,TRANSFERS
+B77-07101,Why will my transfer not go through?!  Keep getting an error message.,TRANSFERS
+B77-07105,I was trying to purchase some crypto and the app won't allow me to do it. What's the deal with this? I really wanted to complete the exchange.,TRANSFERS
+B77-07110,why can't my beneficiary make transactions?,TRANSFERS
+B77-07112,Why am I unable to transfer money when I was able to before?,TRANSFERS
+B77-07113,"Hello I am unable to exchange the crypto currency through the app, i am very keen to buy. Please let me know the issue.    interested buying crypto currency but i am unable to purchase it through the application,i do want to do the exchange, Could you please let me know what is the problem?",TRANSFERS
+B77-07118,Why can I not do a transfer to a beneficiary?,TRANSFERS
+B77-07129,I couldn't transfer to an account.,TRANSFERS
+B77-07135,I could not transfer to a beneficiary,TRANSFERS
+B77-07138,I couldn't transfer money to a beneficiery,TRANSFERS
+B77-07140,"Hi,  Is there any problem with app? As i am facing some issues with the exchange of crypto currency. I am extremely interested in buying.",TRANSFERS
+B77-07143,What is preventing me from adding a specific beneficiary?,TRANSFERS
+B77-07149,Hi i received an error message informing me about the transaction failure. I have done the money transfer before and it never failed. Please let me know what is the issue this time.,TRANSFERS
+B77-07153,is a transfer to a beneficiary allowed?,TRANSFERS
+B77-07154,What are then rules on beneficiaries?,TRANSFERS
+B77-07158,I am having trouble transferring money to a beneficiery.,TRANSFERS
+B77-07161,Why would my beneficiary not be allowed?,TRANSFERS
+B77-07164,I didn't know there was a charge for tranferring. What is the charge?,CHARGES
+B77-07165,"I transferred money, why was charged for an extra fee?",CHARGES
+B77-07170,why am I being charged a fee for transferring money ?,CHARGES
+B77-07171,I transferred money from one account to another account and I charged a fee for it. Why is that?,CHARGES
+B77-07172,Why was I charged extra when transferring?,CHARGES
+B77-07178,Should I be seeing a fee applied for my money transfer?,CHARGES
+B77-07180,"I made a transfer and the receiver said an amount was received, but not exactly the same as the right amount. I now have to transfer more to get the remainder to the receiver. Can you alert me about this. What's been happening?",CHARGES
+B77-07193,"I transferred money, but I think I've been charged a fee for it?",CHARGES
+B77-07196,"I was charged a fee for the transfer, but can you tell me why?",CHARGES
+B77-07197,"So I've been using my account frequently to manage payments for my vacation house in a different country, and now I'm getting hit with ridiculously high fees! What's with that? Ought not I be rewarded as a frequent user?",CHARGES
+B77-07199,There's something wrong on my bill. A transfer fee should never have been added.,CHARGES
+B77-07207,why is there a fee for the transfer I made?,CHARGES
+B77-07208,Why has transferring money resulted in a charge?,CHARGES
+B77-07212,I made a transfer and was charged extra. Why?,CHARGES
+B77-07213,"I thought I can make transfers for free, this is not fair. I bought something online from abroad and there was some weird additional fee that I've never seen before?",CHARGES
+B77-07241,Why would I be charged an extra fee while doing a transfer?,CHARGES
+B77-07242,"I do not like this, I made a simple transfer but I have an additional charge for doing so.",CHARGES
+B77-07244,I tried to transfer money to a receiver and they didn't get the right amount. What is going on and who do I contact to help me?,CHARGES
+B77-07251,Why was I charged a fee for transferring money,CHARGES
+B77-07257,Why was I charged a random fee for a transfer I made?,CHARGES
+B77-07259,"I've used my account frequently over the last month to manage my payments from abroad for my new place. I noticed that my fees have suddenly increased. As a frequent customer, shouldn't I be rewarded rather than suddenly being subject to a new fee?",CHARGES
+B77-07263,I thought transfers were free of charge.  I bought something abroad and got charged a ridiculous fee. How do I get this problem fixed.,CHARGES
+B77-07264,Why was there an extra charge when I transferred money?,CHARGES
+B77-07267,What is this fee for transferring money?,CHARGES
+B77-07271,I made a transfer and the person I transferred the money to didn't receive the right amount? Why did this happen and how do I get the rest of the money to them?,CHARGES
+B77-07272,Why did I get charged a fee for transferring money?,CHARGES
+B77-07275,Can you elaborate on why I have an extra charge just for transferring?,CHARGES
+B77-07282,Why was money taken for a transfer?,CHARGES
+B77-07284,I don't appreciate the extra fees being siphoned from my account. I was helping some friends move to Japan and we were buying home decorations at the local stores. The  receipts differed greatly from what showed up in my bank account and my statement. When can I expect the extra fees to be back in my account?,CHARGES
+B77-07287,A receiver made me aware that they did not receive the full transfer that I made. The amount was showing to be a bit less. I now have to make a second transfer just to make up the difference. Can you reach out and let me know what's going on?,CHARGES
+B77-07300,Does it cost anything to buy something from another country? Like is there going to be hidden transfer fees or currency conversion fees?,CHARGES
+B77-07304,Why are there additional fees for transfers?,CHARGES
+B77-07306,Hey I thought transfers were free.  Why are you charging me?,CHARGES
+B77-07307,"I transferred money to a receiver within the EU and they received a lesser amount than expected.  Now I will have to send additional money to the receiver in order to make up the difference.  I'm not sure what went wrong, can you please advise?",CHARGES
+B77-07311,"Hi! I'm a university student studying abroad and I noticed that when I was trying to cross-reference my budget for this month that there were extra fees I was not expecting. Why is that? I've had this account for years and I haven't had any trouble so far, it might not even be on your all's end since I'm still new to international travel and finance, but I wanted to double check in case a mistake was made!",CHARGES
+B77-07316,Why was my transfer charged a fee?,CHARGES
+B77-07319,I was charged a fee for a transfer. Where did it come from?,CHARGES
+B77-07321,How come a fee was charged when I tranferred money,CHARGES
+B77-07325,I noticed a charge for a transfer.  Why is this?  Is it because I did an international transfer?,CHARGES
+B77-07327,This transfer incurred a fee that I don't think is right.,CHARGES
+B77-07334,Can my salary be received here?,TRANSFERS
+B77-07337,I am paid by my employer in GBP; do I need to do anything in the app to indicate this?,TRANSFERS
+B77-07340,How can I receive money?,TRANSFERS
+B77-07341,I received a transfer in GBP how do I change it to a different currency?,TRANSFERS
+B77-07346,How do I transfer funds if I am paid in GBP?,TRANSFERS
+B77-07347,am i able to receive my salary this way?,TRANSFERS
+B77-07350,How can I receive my salary with a different currency?,TRANSFERS
+B77-07354,i want to get my salary deposited as pesos?,TRANSFERS
+B77-07355,My salary is deposited in GBP. Do I need to choose the currency?,TRANSFERS
+B77-07362,Can i receive transfers from my employer this way?,TRANSFERS
+B77-07363,Can my friend send me money if it is not in US dollars?,TRANSFERS
+B77-07367,What are the steps for my friend to send me money?,TRANSFERS
+B77-07381,"My friend wants to send me money, can she?",TRANSFERS
+B77-07385,Can I transfer money using a different currency?,TRANSFERS
+B77-07387,Can I transfer my salary onto here?,TRANSFERS
+B77-07393,What will I need to configure if my salary is in GBP?,TRANSFERS
+B77-07395,Who can send me money?,TRANSFERS
+B77-07396,"My salary is in GBP, is this something I need to configure?",TRANSFERS
+B77-07402,How can I receive my salary in another currency?,TRANSFERS
+B77-07414,How can my friend pay me?,TRANSFERS
+B77-07416,Can I use a transfer to receive my transfer?,TRANSFERS
+B77-07434,"Your system is broken. My transfers keep failing, 5 times now.",TRANSFERS
+B77-07435,I tried to make a transfer like five different times. Why won't your system let me? Is it broke?,TRANSFERS
+B77-07446,I tried to make a transfer but it failed. will you tell me why?,TRANSFERS
+B77-07449,I really need some help to understand why my transfer keeps failing. I'm trying to send money to a friend. Please help.,TRANSFERS
+B77-07452,"Hi, I'm in progress of purchasing a flat and am trying to make to make a payment.  An error is appearing, and I need assistance.",TRANSFERS
+B77-07459,Why did my transfer fail?  What can I do?,TRANSFERS
+B77-07469,Why can't I make a transfer?,TRANSFERS
+B77-07474,Can you tell my why my funds transfer did not work properly?,TRANSFERS
+B77-07477,Why can I not make a transfer?,TRANSFERS
+B77-07478,"My transfer failed, why did that happen?",TRANSFERS
+B77-07484,The transfer I tried to make failed.,TRANSFERS
+B77-07489,"My card couldn't complete a transfer, why?",TRANSFERS
+B77-07490,"Hey, I'm buying a flat and I need my mortgage to go though. However, every time I check I get an error message. Is there any way you can help me with this transfer.",TRANSFERS
+B77-07498,What went wrong when I tried to do my transfer?,TRANSFERS
+B77-07504,"After I attempted a transfer, it failed.",TRANSFERS
+B77-07506,"What stopped my transfer, from being accepted?",TRANSFERS
+B77-07508,What caused my transfer to fail?,TRANSFERS
+B77-07511,How is this transfer supposed to work? It's not working for me.,TRANSFERS
+B77-07519,My transfer didn't complete. Why can't I access funds?,TRANSFERS
+B77-07525,"I attempted a transfer, but it failed.",TRANSFERS
+B77-07527,Hello. I'm trying to transfer some money to a friend but it keeps getting rejected. can you help me?,TRANSFERS
+B77-07537,Why has my payment not transferred?,TRANSFERS
+B77-07538,I tried to do a transfer but it didn't go through.,TRANSFERS
+B77-07540,I need help making this transfer. I keep getting an error. I'm trying to purchase a flat but i need my mortgage payment to go through first. Can you help?,TRANSFERS
+B77-07565,Why can't I complete the transfer?,TRANSFERS
+B77-07568,How can I link my bank to my top up account?,TRANSFERS
+B77-07579,Can you please explain how to transfer money using the bank transfer process?,TRANSFERS
+B77-07580,How simple is it to transfer money into my account?,TRANSFERS
+B77-07589,I need to deposit money to my account,TRANSFERS
+B77-07593,Please provide details on how to top up my account using transfer option,TRANSFERS
+B77-07595,How does it work when I transfer money into my account?,TRANSFERS
+B77-07596,I need assistance with transferring funds to another account.,TRANSFERS
+B77-07600,I need to move money from another bank to this account.,TRANSFERS
+B77-07604,"I want to do a bank transfer to this bank, from an account at another bank.",TRANSFERS
+B77-07605,What are my bank details so I can do a transfer?,TRANSFERS
+B77-07606,How would I use a bank transfer for topping my account?,TRANSFERS
+B77-07610,I'd like to know how transferring my money into my account works.,TRANSFERS
+B77-07612,How do I top up my account with a bank transfer?,TRANSFERS
+B77-07616,I want to transfer money into my account,TRANSFERS
+B77-07624,What currencies can I use to top up my account?,TRANSFERS
+B77-07636,I have zero dollars in my account. Can I submit additional funds via bank transfer?,TRANSFERS
+B77-07641,Is a bank transfer acceptable for topping up my account?,TRANSFERS
+B77-07642,I have no more money in my account.  Is there a way to do a bank transfer to put money into my account?,TRANSFERS
+B77-07649,How can I top up my account by bank transfer?,TRANSFERS
+B77-07655,Can I top-up my card using a bank transfer.,TRANSFERS
+B77-07663,What can I expect if I use bank transfer to top up my account?,TRANSFERS
+B77-07666,I would like to move money from one account to another to top off my account. Can you explain how I can do that?,TRANSFERS
+B77-07667,Can I withdraw money from another bank and transfer it into my empty account?,TRANSFERS
+B77-07669,How can I transfer money to this account from another bank?,TRANSFERS
+B77-07683,What is the verification code for my top up card?,TOPUPS
+B77-07705,why do i have to verify top up?,TOPUPS
+B77-07715,How do I find the code needed in order to verify my top-up card?,TOPUPS
+B77-07725,I can't see a verification code anywhere,TOPUPS
+B77-07738,Help me verify the card used on a top-up.,TOPUPS
+B77-07746,Why do i have to verify my top-up card?,TOPUPS
+B77-07753,is there a reason i need to verify top up,TOPUPS
+B77-07754,Is the verification number on the top up card,TOPUPS
+B77-07758,I am looking for my top-up verification code and cannot find it.,TOPUPS
+B77-07772,Why do we need to verify top-ups?,TOPUPS
+B77-07773,How are top-ups verified?,TOPUPS
+B77-07780,Where do i verify a top-up card?,TOPUPS
+B77-07782,why do you verify the top up,TOPUPS
+B77-07784,"I just want to top-up, why do I need to verify anything?",TOPUPS
+B77-07799,How can I verify my top up?,TOPUPS
+B77-07800,I need help finding the verification code on the top up card.,TOPUPS
+B77-07803,How do I go about verifying the top-up card?,TOPUPS
+B77-07815,How much does it cost to get more cards?,CARDS
+B77-07816,How can I create another card linked to this account?,CARDS
+B77-07820,Can I have more physical cards?,CARDS
+B77-07826,Do you charge for sending out more cards?,CARDS
+B77-07827,I need a second card on this account for my daughter.,CARDS
+B77-07828,How can I get another card?,CARDS
+B77-07836,"Can my daughter also have a card issued in her name, but linked to my account?",CARDS
+B77-07837,I'd like to order another card,CARDS
+B77-07841,My daughter would like a card from my account?  Can I do this?,CARDS
+B77-07848,Am I permitted to have a spare card?,CARDS
+B77-07851,I would like to purchase another card.,CARDS
+B77-07852,Is it possible to order another card?,CARDS
+B77-07853,I'd like to have extra cards. Will I have to pay for that?,CARDS
+B77-07855,How do i request more physical cards?,CARDS
+B77-07856,What steps do I need to get another card?,CARDS
+B77-07860,How do I obtain a second card?,CARDS
+B77-07863,How much would an extra card cost?,CARDS
+B77-07865,Do you send duplicate cards?,CARDS
+B77-07868,I need another card,CARDS
+B77-07873,I need more physical cards.,CARDS
+B77-07879,I need more physical cards than I have right now!,CARDS
+B77-07884,I would like to get additional physical cards at this time,CARDS
+B77-07903,Can I get another card?,CARDS
+B77-07904,I would like to get some extra cards?,CARDS
+B77-07907,Is there a fee for sending out more cards?,CARDS
+B77-07911,Is there a fee for sending additional cards?,CARDS
+B77-07913,I would like a second card.,CARDS
+B77-07917,how is it possible to add another card to account,CARDS
+B77-07925,I want a backup second card. Is this possible?,CARDS
+B77-07931,Is there any way I can get more physical cards to use with my account?,CARDS
+B77-07940,Can I use a check to get gas?,TOPUPS
+B77-07950,How do I use a cheque to top up?,TOPUPS
+B77-07957,Can I only top-up digitally? Or could I use cash?,TOPUPS
+B77-07960,I need to top up using a cheque,TOPUPS
+B77-07975,I'm trying to use a cheque to top up,TOPUPS
+B77-07976,How do you top up with a cheque?,TOPUPS
+B77-07978,where do I go to top up with cash?,TOPUPS
+B77-07988,Where do I look for cash top up?,TOPUPS
+B77-07989,Where can I find top up by cash deposit?,TOPUPS
+B77-07990,how do i find top up for cash deposit,TOPUPS
+B77-07994,Is it possible for me to top up with cash?,TOPUPS
+B77-07996,I wish to be able to top up with cash.,TOPUPS
+B77-08005,Is there an option to top up with a cheque?,TOPUPS
+B77-08018,Can I purchase with cash or cheque?,TOPUPS
+B77-08019,Where would I find top up by cash deposit?,TOPUPS
+B77-08020,Can I add to my account using a cheque?,TOPUPS
+B77-08023,Do you accept cash?,TOPUPS
+B77-08024,May I transfer a cheque into my account?,TOPUPS
+B77-08028,how can i add money to my account if you don't accept cash,TOPUPS
+B77-08035,How do you top-up using cash?,TOPUPS
+B77-08044,How long before a check I send clears?,TOPUPS
+B77-08046,Can I top up my account with a check?,TOPUPS
+B77-08052,Do I have to pay for a physical card?,CARDS
+B77-08054,what steps do i do to get a real card,CARDS
+B77-08063,how do i get a new card,CARDS
+B77-08068,I would like a physical card,CARDS
+B77-08072,Does it cost anyting to get my own card?,CARDS
+B77-08079,I want a real card,CARDS
+B77-08082,What do I owe for a new card?,CARDS
+B77-08084,What areas are cards delivered to?,CARDS
+B77-08086,Is there a fee to get an actual card?,CARDS
+B77-08088,What does the bank charge for lost or stolen card replacements?,CARDS
+B77-08095,"Can I get a physical card for free, or is there a charge?",CARDS
+B77-08096,How do I get my card?,CARDS
+B77-08099,Do I receive the physical card for free,CARDS
+B77-08106,Can I get a card in person?,CARDS
+B77-08108,Can I order a card?,CARDS
+B77-08110,Can I receive my card anywhere?,CARDS
+B77-08112,How to order my card?,CARDS
+B77-08115,Can you tell me how do I get a card?,CARDS
+B77-08126,Is it possible to get a real card?,CARDS
+B77-08131,What is the cost for physical cards?,CARDS
+B77-08132,Do I get an actual card?,CARDS
+B77-08134,How do I order my card?,CARDS
+B77-08140,What do I need to do in order to get a new card?,CARDS
+B77-08144,I need a physical card.  What are the fees?,CARDS
+B77-08155,Do I get a real card?,CARDS
+B77-08161,Will there be a fee to receive a physical card?,CARDS
+B77-08164,Where are the cards transported to?,CARDS
+B77-08169,Can I use my virtual card to complete transactions for memberships?,CARDS
+B77-08179,Is there a reason why my virtual card won't work?,CARDS
+B77-08193,I can't get my virtual card to work at all,CARDS
+B77-08196,"I received my Virtual card information, but was unable to use it to make a purchase. Why did this happen and what can I do?",CARDS
+B77-08197,Why can't I make multiple payments with my virtual card?,CARDS
+B77-08200,virtual card won't work for me,CARDS
+B77-08201,My disposable virtual card won't work.,CARDS
+B77-08205,What do I do if my disposable virtual card doesn't work?,CARDS
+B77-08219,Can I make a withdraw in my home currency at an ATM? I'm on vacation and don't have cash with me. This is cause for a bit of concern. Is it possible to withdraw here without additional fees?,CHARGES
+B77-08223,"When I got cash, the exchange rate applied was wrong.",CHARGES
+B77-08225,I think I was charged a different exchange rate than what was posted at the time.,CHARGES
+B77-08230,I withdrew  money from the ATM and was overcharged.  It said nothing about an extra fee.,CHARGES
+B77-08243,what are the exchange rates for getting cash,CHARGES
+B77-08249,Can i get money in my home currency at some ATM ? As I am on holiday and bit concerned because i do not have any cash with me . Is it possible to withdraw without any additional cost.,CHARGES
+B77-08252,"Hello,  In my most recent ATM transaction, I didn't receive nearly as much cash as I thought I would - what is your exchange rate policy?",CHARGES
+B77-08255,I was needing you to see if the exchange rate is correct from when i got cash,CHARGES
+B77-08256,I did not get the right exchange rate while getting my cash out.,CHARGES
+B77-08257,Why is the exchange rate different than expected on my transaction?,CHARGES
+B77-08258,I think the bank made a mistake on the exchange rates,CHARGES
+B77-08260,When I exchanged currencies the value of my money changed.,CHARGES
+B77-08264,I exchanged cash when traveling and the rate was incorrect.,CHARGES
+B77-08274,I didn't receive the correct amount of cash when I exchanged it overseas.,CHARGES
+B77-08276,I believe that the rate of exchange for my cash withdrawl is incorrect.,CHARGES
+B77-08282,I wasn't applied the correct exchange rate when getting cash,CHARGES
+B77-08286,I noticed the exchange rate for cash withdrawal isn't right.,CHARGES
+B77-08310,My cash withdrawl has the wrong rate of exchange.,CHARGES
+B77-08327,I thought I was going to receive more currency?,CHARGES
+B77-08328,While on vacation I used an ATM to get cash and was overcharged. These charges are ridiculous and had I known about them I would have never used it.,CHARGES
+B77-08330,"When I got cash, my exchange rate was off.",CHARGES
+B77-08335,I'm upset because I got charged a ridiculous fee when making an ATM withdrawal over a holiday weekend.  It didn't notify me beforehand either or I wouldn't have ever done it.,CHARGES
+B77-08337,"I was using foreign currency at an ATM, but the rate was typed in wrong.",CHARGES
+B77-08339,the exchange rate for my withdrawal is wrong,CHARGES
+B77-08340,The exchange rate applied was incorrect when I was traveling outside the country.,CHARGES
+B77-08350,I was charged an incorrect exchange rate for a withdrawal.,CHARGES
+B77-08352,"I draw out money from your ATM during holidays, and was charged insanely. I wouldn't have done it, if i had a little sense about the shocking charges.",CHARGES
+B77-08353,In a recent withdrawal I received less cash than I expected to receive.  Did someone make an error with the exchange rate?,CHARGES
+B77-08361,The exchange rate was wrong in the foreign country I got cash in.,CHARGES
+B77-08362,The exchange rate for foreign ATM currency is wrong.,CHARGES
+B77-08365,The rate of exchange for my cash withdrawal is wrong.,CHARGES
+B77-08371,I think the exchange rate is wrong for my ATM withdrawal,CHARGES
+B77-08375,What are the disposable cards for?,CARDS
+B77-08385,When will you be taking orders for disposable virtual cards?,CARDS
+B77-08391,Please tell me how disposable virtual cards work?,CARDS
+B77-08398,What is the process to create a disposable virtual card?,CARDS
+B77-08410,Where do I get a disposable card,CARDS
+B77-08415,How can I get a disposable virtual card?,CARDS
+B77-08418,Please explain how I use the disposable cards?,CARDS
+B77-08423,can i get a virtual card,CARDS
+B77-08430,Can you provide me a disposable virtual card?,CARDS
+B77-08432,Can you help me get a disposable virtual card?,CARDS
+B77-08433,Can I order a disposable virtual card?,CARDS
+B77-08435,Is it possible to get a disposable virtual card as well?,CARDS
+B77-08439,Where do I get a disposable virtual card?,CARDS
+B77-08453,I'm not sure how disposable virtual cards work. Please help.,CARDS
+B77-08457,Can you tell me how to get a disposable virtual card?,CARDS
+B77-08462,How to a go about ordering a disposable virtual card?,CARDS
+B77-08467,I have heard about these disposable virtual cards but don't understand how they work.,CARDS
+B77-08469,I think my top-up has failed.,TOPUPS
+B77-08474,For what reason did my top-up fail?,TOPUPS
+B77-08475,I can't add any more money.,TOPUPS
+B77-08477,I topped up but the app denied it,TOPUPS
+B77-08481,Why did my credit card get declined for top up?,TOPUPS
+B77-08488,I tried using my credit card with top up but it didn't work! I thought it was supposed to?,TOPUPS
+B77-08490,Why isn't my topup working?,TOPUPS
+B77-08499,I don't think that my top-up worked.,TOPUPS
+B77-08500,Tell me why my topup wouldn't go through?,TOPUPS
+B77-08503,"I tried topping up my account but it failed, can you help me?",TOPUPS
+B77-08504,Why has my top up failed?,TOPUPS
+B77-08506,Why has my top-up failed?,TOPUPS
+B77-08509,Can you find out why my credit card didn't process payment? It was declined for top up so what's the deal?,TOPUPS
+B77-08516,My top-up didn't work.,TOPUPS
+B77-08526,My top up has failed,TOPUPS
+B77-08536,My credit card got declined for top up! What's going on? Can you check on why it didn't go through?,TOPUPS
+B77-08538,Trouble with my top up,TOPUPS
+B77-08539,I'm confused as to why my top-up did not go through.,TOPUPS
+B77-08540,I added money but my top-up wasn't processed by the app.,TOPUPS
+B77-08542,"I have the funds, why can I not use my top-up?",TOPUPS
+B77-08554,I need help reapplying my top-up. It seems it isn't working.,TOPUPS
+B77-08561,I wanted to top up my account and it doesn't look like it worked,TOPUPS
+B77-08566,It does not appear that my message went through.,TOPUPS
+B77-08577,Can you tell me why my credit card was declined while trying to top-up?,TOPUPS
+B77-08579,"Hi, I am experiencing problems while trying to top-up with my card. I have never experienced any problems doing this before. Could you please help me?",TOPUPS
+B77-08583,Problems with my top up,TOPUPS
+B77-08587,"Hello, I tried to top up with my card, but it didn't work. I just got it a couple days before and it works fine. What's the deal? Can you check into this?",TOPUPS
+B77-08589,My topping up didn't go through.,TOPUPS
+B77-08599,My top-up is not working. Why is that?,TOPUPS
+B77-08603,I added funds to my account but the app didn't process it.,TOPUPS
+B77-08606,is there a way to fix my top up,TOPUPS
+B77-08611,"Hi, I tried to top up my card today and it did not work. I have tried it in the past and it worked just fine but it won't do it anymore. Can you help me out?",TOPUPS
+B77-08617,I've made a transfer from France two days ago but I was wondering if international transfers take longer to arrive because it hasn't made it yet.,TRANSFERS
+B77-08626,"Hello I made a bank account transfer from the UK. The transfer was a couple hours ago, nothing has shown up yet.  Can you check to see if everything okay. Please.",TRANSFERS
+B77-08629,Money that I have transferred hasn't arrived yet,TRANSFERS
+B77-08630,I made a transfer from France two days ago now but there hasn't made it there yet. Do international transfers take longer?,TRANSFERS
+B77-08632,I am wondering about a transfer from a different country that doesn't show up yet?,TRANSFERS
+B77-08636,How long before a bank transfer shows up in the account?,TRANSFERS
+B77-08657,I had transferred some money but the balance hasn't changed.,TRANSFERS
+B77-08662,How long does it take for a bank transfer to show on my balance?,TRANSFERS
+B77-08665,The money that I have transferred hasn't arrived yet.,TRANSFERS
+B77-08666,How long do transfers take to show up in my account?,TRANSFERS
+B77-08668,My money hasn't been transferred yet.,TRANSFERS
+B77-08673,I did a transfer but the balance is the same.,TRANSFERS
+B77-08677,I am still waiting on my bank transfer,TRANSFERS
+B77-08681,Why hasn't my money transfer shown up yet?,TRANSFERS
+B77-08684,"I made a bank transfer earlier from my UK account.  I don't see it yet, can you check the status?",TRANSFERS
+B77-08688,Why isn't my balance updating?  I did a bank transfer and it isn't current.,TRANSFERS
+B77-08697,After transfering some money my balance hasn't changed.,TRANSFERS
+B77-08703,How long does a bank transfer take to show up in available funds?,TRANSFERS
+B77-08707,I don't see any change in my balance.,TRANSFERS
+B77-08718,I'm wondering how long it takes for my money to get to me after a bank transfer.,TRANSFERS
+B77-08724,"Can you tell me how long it would take, to make a transfer from France? I made one 2 days ago and its not there yet.",TRANSFERS
+B77-08727,My transfer is pending too long.,TRANSFERS
+B77-08730,My account balance has not updated to reflect my recent transfer.,TRANSFERS
+B77-08732,"Bank transfer to account did not show up, please help?",TRANSFERS
+B77-08733,How long does it take for money to transfer?,TRANSFERS
+B77-08734,Where's the money I transferred into my account?,TRANSFERS
+B77-08736,Why is it taking so long to update my balance transfer?,TRANSFERS
+B77-08747,Good afternoon. I made a transfer from my UK bank account.  I haven't seen anything on the account in the pass few hours. Please check the account to make sure everything is fine.,TRANSFERS
+B77-08749,I want to be sure that everything is okay here. I just made a transfer from a UK account and it is still not showing up. How long does this typically take?,TRANSFERS
+B77-08754,Why didn't the money I transferred into my account get added to my balance?,TRANSFERS
+B77-08755,Help me find the transfer that I did.,TRANSFERS
+B77-08756,"I recently transferred some cash, but the balance has not changed.",TRANSFERS
+B77-08760,How long do I have to wait for my bank transfer to appear in my account?,TRANSFERS
+B77-08763,I transferred money to my account but it is not showing.,TRANSFERS
+B77-08778,How long do I have to wait until the transferred money shows up?,TRANSFERS
+B77-08781,When will my transfer process?,TRANSFERS
+B77-08790,Why do I see a random withdrawal in my app?,FRAUD
+B77-08793,There is a withdrawal on my account that I don't remember initiating.,FRAUD
+B77-08803,What is this witdrawal,FRAUD
+B77-08807,The app says I got cash from an ATM but I didn't,FRAUD
+B77-08836,My app is showing a cash balance that I did not receive.,FRAUD
+B77-08844,I do not know what this cash withdrawal is,FRAUD
+B77-08846,I see a cash withdrawal in the app that I did not do.,FRAUD
+B77-08848,"Hi, It's urgent, please freeze my card. As someone has withdrawn money using my card in odd remote town. Since i have not done this withdrawal. Do it fast.",FRAUD
+B77-08855,I think there's been an unauthorized cash withdrawal from my account.,FRAUD
+B77-08860,I believe my card has been compromised because of a strange withdrawal,FRAUD
+B77-08867,There is a cash withdrawal on my statement that I did not make,FRAUD
+B77-08869,"My bank app said that I got cash from an ATM, but that's a mistake.",FRAUD
+B77-08874,there is money in my account that i didnt put there,FRAUD
+B77-08875,Somebody is taking money out of my account without my approval in another town separate from me. Please place a freeze on my account until I can make it to the bank.,FRAUD
+B77-08880,"I am using the app, and I see cash withdrawals that I did not authorize.",FRAUD
+B77-08891,There's a cash withdrawal that  didn't make that is showing up.,FRAUD
+B77-08893,I am seeing in the App a some cash withdrawal that I did not do,FRAUD
+B77-08896,"Someone is using my card to purchase flights to New York it's not me because I'm not going to New York, please can you cancel the card and refund the money?",FRAUD
+B77-08898,"Some cash was withdrawn in the app, but I did not do it.",FRAUD
+B77-08899,My wallet got stolen a couple hours ago and now I've seen there already is a withdrawal. Help this is absolutely urgent I don't want to loose more money,FRAUD
+B77-08903,I have my card here with me and someone has just made a withdrawal for 500. Please help!,FRAUD
+B77-08905,Someone else used my card to withdraw cash from an ATM,FRAUD
+B77-08911,Why is there a cash withdrawal I didn't make?,FRAUD
+B77-08918,"I think someone might have a copy of my card because a 500 dollar withdrawal was made, and it wasn't me. Can you please help?",FRAUD
+B77-08924,Why would the app show a withdrawal that I did not make?,FRAUD
+B77-08939,There is random cash in my account.,FRAUD
+B77-08940,A cash withdrawal that I didn't authorize is shown on my account - can you please cancel my card as soon as possible?,FRAUD
+B77-08944,Some cash I didn't get shows in my app,FRAUD
+B77-08946,Are there any hidden extra fees for currency exchanges?,CHARGES
+B77-08949,What are the currency exchange fees?,CHARGES
+B77-08950,Do you charge a fee on currency exchange?,CHARGES
+B77-08951,What is the current exchange fee?,CHARGES
+B77-08952,Will I be charged an extra fee if I need to exchange currency?,CHARGES
+B77-08958,Exchange fee help?,CHARGES
+B77-08960,exchanging currencies costs what?,CHARGES
+B77-08961,How much will I be charged for a cross-currency exchange?,CHARGES
+B77-08967,IS there a fee to exchange currency?,CHARGES
+B77-08978,"Since I need to exchange currencies frequently, would you be able to offer me a discount?",CHARGES
+B77-08980,How much do I have to pay to accept an international transfer?,CHARGES
+B77-08982,I exchange my currency quite a bit.  Do I get an exchange price break?,CHARGES
+B77-08987,How much does currency exchange cost?,CHARGES
+B77-08992,Will I get charged on a foreign currencies exchange?,CHARGES
+B77-08993,Fees for currency exchange,CHARGES
+B77-08997,Do currency exchanges cost extra?,CHARGES
+B77-09007,"If I exchange foreign currency, are there any other charges?",CHARGES
+B77-09015,What kind of charges should I expect to exchange currencies?,CHARGES
+B77-09016,What is your currency exchange fee?,CHARGES
+B77-09027,Does a discount apply if I exchange currencies frequently?,CHARGES
+B77-09029,"If I exchange currencies frequently, is there a discount?",CHARGES
+B77-09034,Please tell me what the exchange fee is.,CHARGES
+B77-09035,Please provide currency exchange rates,CHARGES
+B77-09037,Do I get any sort of discount on volume for a lot fo currency exchanges?,CHARGES
+B77-09040,Will there be any extra fees if I exchange currencies?,CHARGES
+B77-09043,"If someone in a different country sends me money, do I have to pay a fee?",CHARGES
+B77-09045,Do I have to pay more for exchanges?,CHARGES
+B77-09046,Can I be charged for exchanging foreign currency?,CHARGES
+B77-09049,What's the fee for exchange of foreign currencies?,CHARGES
+B77-09050,"My job requires me to do a lot of exchanging currency, and I was wondering about any possible discounts or lower prices.",CHARGES
+B77-09052,Are there any fees when exchanging to foreign currencies?,CHARGES
+B77-09053,are there any exchange fees,CHARGES
+B77-09056,Do I need to pay more for exchanging currencies?,CHARGES
+B77-09057,where do i find out about exchange fees,CHARGES
+B77-09058,What exactly is the exchange fee?,CHARGES
+B77-09061,Is there an extra charge to exchange different currencies?,CHARGES
+B77-09066,What is the charge for using a Top up card in the US?,CHARGES
+B77-09076,Do I have to pay extra if I use an international card to top up my account?,CHARGES
+B77-09077,What are the charges for topping up US card?,CHARGES
+B77-09081,Will I be charged for topping up?,CHARGES
+B77-09089,how much is the fee for topping by card,CHARGES
+B77-09092,I was wondering if you will take any fees in exchange for top ups?,CHARGES
+B77-09093,Are there any charges for European bank card for top up?,CHARGES
+B77-09100,Is there a fee for european bank cards?,CHARGES
+B77-09102,When I add money to my international card do you charge a fee to do so?,CHARGES
+B77-09115,How much does it cost to top up a US-issued card?,CHARGES
+B77-09116,Will you charge me for topping up with a European card?,CHARGES
+B77-09121,how should i add money to my card,CHARGES
+B77-09122,is it free to add money to my card,CHARGES
+B77-09129,what is the fee for topping up by card?,CHARGES
+B77-09130,Is there a charge to use a Top up card in the US?,CHARGES
+B77-09145,Is there a fee for topping up by charge card?,CHARGES
+B77-09148,Would I be charged any fees if I added money to my account using an international card?,CHARGES
+B77-09151,Is there a charge for using an European bank card for top up?,CHARGES
+B77-09154,Will it cost extra to add money to an international card?,CHARGES
+B77-09171,How much is it to use my US debit or credit card to top up?,CHARGES
+B77-09178,How much does top up fees cost?,CHARGES
+B77-09183,How do I verify my new card?,CARDS
+B77-09186,Can someone assist me with activating my card?,CARDS
+B77-09193,Can I have my card activated?,CARDS
+B77-09196,I tried activation my card and it didn't employment,CARDS
+B77-09198,Activate my card,CARDS
+B77-09200,Is my card activated?,CARDS
+B77-09216,How can my new card be activated?,CARDS
+B77-09218,How do I turn on my new card?,CARDS
+B77-09220,Would you be so kind as to activate my card? Thanks,CARDS
+B77-09226,What do I need for activation of my card?,CARDS
+B77-09237,I need to activate my card.,CARDS
+B77-09242,I am having trouble activating my card.,CARDS
+B77-09244,I'm not able to activate my card how do I fix this problem?,CARDS
+B77-09245,I cannot activate my card.,CARDS
+B77-09246,How can I activate the new card i got?,CARDS
+B77-09247,how long should i wait ti activate my card,CARDS
+B77-09248,How do I activate a card?,CARDS
+B77-09254,"You can activate your card in a few seconds by going to account, hitting activate, and just following the directions.",CARDS
+B77-09259,I would like to activate my card what do I need to do?,CARDS
+B77-09264,Can someone assist me with activating my new card?,CARDS
+B77-09266,I would like to have assistance with activating my card.,CARDS
+B77-09267,Tell me how to renew my new card?,CARDS
+B77-09282,My new card needs activating.,CARDS
+B77-09285,How can i make my card active?,CARDS
+B77-09292,What is the process for activating my card and using it?,CARDS
+B77-09303,Help me activate my card.,CARDS
+B77-09304,"How long does it take to activate the card, as it does not look like its working?",CARDS
+B77-09308,I need to do a card activation.,CARDS
+B77-09316,I would like my card activated.,CARDS
+B77-09317,How can I make my card ready to use?,CARDS
+B77-09324,"I want to use my card, how would I activate it?",CARDS
+B77-09332,Help my activate my card.,CARDS
+B77-09347,Why did they take more money out then I withdrawed?,CHARGES
+B77-09350,I was charged for getting cash.,CHARGES
+B77-09361,WHY IS THERE AN EXTRA FEE FOR USING THE ATM??!!!,CHARGES
+B77-09362,Is the fee with my cash withdrawal a mistake?,CHARGES
+B77-09363,Why did using an ATM cause me to have an extra fee charged?,CHARGES
+B77-09380,Why was I charged for withdrawing cash?,CHARGES
+B77-09397,Is there a reason I was charged an extra fee for using the ATM?,CHARGES
+B77-09398,There was an extra fee when I was at the ATM.  Why?,CHARGES
+B77-09402,Tell me why there is a charge on my cash withdrawl.,CHARGES
+B77-09404,Why am I being charged to make cash withdrawals? I thought they were supposed to be free!,CHARGES
+B77-09406,I got charged a fee that shouldn't be there from my cash,CHARGES
+B77-09410,"I was charged for a cash withdrawal, why?",CHARGES
+B77-09412,Please help!  There was an extra fee when I got cash.,CHARGES
+B77-09414,Can you tell me why I was charged to withdraw cash?,CHARGES
+B77-09419,Explain the extra ATM fees.,CHARGES
+B77-09423,I used an ATM and wanted to know why I was charged an extra fee.,CHARGES
+B77-09428,Why are you charging fees on cash withdrawals? I went to withdraw some money earlier today after buying groceries. There's a fee that wasn't there before.,CHARGES
+B77-09444,Why did I get a fee for getting cash?,CHARGES
+B77-09450,There was an unexpected fee for my cash withdrawal!,CHARGES
+B77-09453,Why did I get charged for a withdrawal?,CHARGES
+B77-09462,Why am I being charged certain fees? I noticed a fee after I withdrew some money for groceries earlier today.,CHARGES
+B77-09468,is there a charge on withdrawals?,CHARGES
+B77-09472,Why did I get charged for withdrawing cash?,CHARGES
+B77-09474,What was the extra charge for withdrawing money?,CHARGES
+B77-09479,to cash withdrawals charge me?,CHARGES
+B77-09485,Why do I have a charge for an ATM withdrawal? I thought these were free?,CHARGES
+B77-09495,Why am i being charged for withdrawing cash funds?,CHARGES
+B77-09504,"Why is there now a charge for making cash withdrawals? I wanted some cash after I went to the grocery store, and there's a new fee!",CHARGES
+B77-09506,Why was I charged a fee for my withdrawal?,CHARGES
+B77-09509,What is the fee for a cash withdrawal?,CHARGES
+B77-09510,"I withdrew money and got a fee, please explain",CHARGES
+B77-09511,I used my card to get cash then I was charged a fee that I shouldn't have been charged.,CHARGES
+B77-09512,I noticed a different charge while I was taking my money out.,CHARGES
+B77-09515,Why is there a fee for getting cash?,CHARGES
+B77-09517,Do I need to do something to get a new card once it expires?,CARDS
+B77-09520,Are there restrictions on new cards in China?,CARDS
+B77-09527,Are there steps I need to take before my card expires?,CARDS
+B77-09533,"In a month, my card will reach its expiration date, am I required to request the next card?",CARDS
+B77-09534,What happens if my card expires?,CARDS
+B77-09540,After my card expires what should I do?,CARDS
+B77-09541,My card is about to expire. What do I need to do to keep using my card?,CARDS
+B77-09542,"My card will expire soon, do I need to order a new one?",CARDS
+B77-09543,Where can I have a new bank card sent to China?,CARDS
+B77-09555,I need a new card before it expires.,CARDS
+B77-09557,Can I wait for you to send me a new card when mine's about to expire?,CARDS
+B77-09558,"When my card expires soon, how fast is the replacement card sent and what are the costs?",CARDS
+B77-09563,My card is about to expire.  Are there any costs with a replacement card?  How quick do you mail it to me?,CARDS
+B77-09566,If my card is about to expire how long would it take to receive a new one and how much would that cost me?,CARDS
+B77-09571,I will need a new card because mine is almost expired.  How fast do I get a replacement and what is the cost?,CARDS
+B77-09579,My card is expiring soon.,CARDS
+B77-09580,My card is about to expired what will happen?,CARDS
+B77-09583,"My card expires soon, will you send me one automatically?",CARDS
+B77-09596,How can I get a card sent to China?,CARDS
+B77-09599,"I want to get a new card before my current one expires, how much will it cost me and how long will it take to get here.",CARDS
+B77-09604,how to get a new card in china,CARDS
+B77-09607,"If my card expires next month, will I need to order a new one?",CARDS
+B77-09612,"If my card is going to expire this month, do I need to order a new one?",CARDS
+B77-09628,"My card's expiration is approaching, how do I replace it.",CARDS
+B77-09629,How do I get a new card when my old one expires?,CARDS
+B77-09631,What is the process when my card is due to expire?,CARDS
+B77-09637,My card is about to expire.  Where do I get a new one.,CARDS
+B77-09638,want to get a new card in china,CARDS
+B77-09640,"My card has an expiration date, will you send a new one automatically?",CARDS
+B77-09642,"My card is expiring, how do I get a new one?",CARDS
+B77-09651,"I need to top up, can I use google pay?",CARDS
+B77-09656,Can I use my American Express card with Apple Pay?,CARDS
+B77-09662,Can I top up with Google Pay?,CARDS
+B77-09663,Am I able to use Apple Pay?,CARDS
+B77-09664,"I got my American Express in Apple Pay, why is top up not working in my country?",CARDS
+B77-09667,"I am having a slight problem with my American express in apple play, can you help me fix the problem with top up?",CARDS
+B77-09675,I would like to know if I can top up with Google Pay.,CARDS
+B77-09678,Why is top up not working for my apple pay app,CARDS
+B77-09692,Can I use my Apple Watch to pay for gas?,CARDS
+B77-09698,My Google pay top up isn't working.,CARDS
+B77-09705,"Using Google Pay, can I top up?",CARDS
+B77-09709,I can't use top up on Google Pay.,CARDS
+B77-09710,"I have received my American express in apple play, looks like top up has an issue, please help?",CARDS
+B77-09715,How do i top up my google pay?,CARDS
+B77-09716,I want to top up with my Apple Watch.,CARDS
+B77-09719,Does google play offer the service to Top up?,CARDS
+B77-09720,Can I top-up my google pay?,CARDS
+B77-09733,Will be Apple Watch be able to let me top up?,CARDS
+B77-09748,I can't see my Google Pay top up. Is it not working correctly?,CARDS
+B77-09749,How can I get my Google pay top up to work?,CARDS
+B77-09754,Can you assist on apple watch top ups?,CARDS
+B77-09758,Google Pay isn't working. What is wrong?,CARDS
+B77-09767,"Can Google Pay be used for top up, please help?",CARDS
+B77-09773,I need to verify my identity. How do I do that?,ACCOUNT
+B77-09776,I'm not sure how to complete the identity checks process.,ACCOUNT
+B77-09777,why must I prove ID,ACCOUNT
+B77-09782,What do I need to do to perform identity checks?,ACCOUNT
+B77-09784,How recent do my documents need to be for verification?,ACCOUNT
+B77-09785,Can you tell me what I need to do for the identity check process?,ACCOUNT
+B77-09787,What documents do I need to validate my identity?,ACCOUNT
+B77-09792,What proof of identification is needed?,ACCOUNT
+B77-09794,What do I need for the identity verification?,ACCOUNT
+B77-09795,Can you tell me what I need for identity validation?,ACCOUNT
+B77-09798,How do I go through the identity checks?,ACCOUNT
+B77-09800,What are the steps to verify identity?,ACCOUNT
+B77-09801,What is the identity verification process?,ACCOUNT
+B77-09802,What are all of the different steps for identity checks?,ACCOUNT
+B77-09808,Please tell me the steps to verify my identity.,ACCOUNT
+B77-09813,What do you require to verify someone's identity?,ACCOUNT
+B77-09818,I don't know how to verify my identity.,ACCOUNT
+B77-09824,What needs to be provided for identity verification?,ACCOUNT
+B77-09829,How do I fill out the identity check?,ACCOUNT
+B77-09836,"If I'm getting my identity verified, what all do I need?",ACCOUNT
+B77-09840,Can I verify my identity?,ACCOUNT
+B77-09847,Which documents do I need for this identity check?,ACCOUNT
+B77-09849,What all is needed for the identity verification?,ACCOUNT
+B77-09860,How do I go about verifying my identity?,ACCOUNT
+B77-09865,What ID do I need to verify my identity?,ACCOUNT
+B77-09866,How do I complete the ID check?,ACCOUNT
+B77-09868,What documents do I need for the identity check?,ACCOUNT
+B77-09869,What do I use to verify my identity?,ACCOUNT
+B77-09878,Please list the countries you support.,ACCOUNT
+B77-09883,Do you have to be in the UK to get a card?,ACCOUNT
+B77-09887,What countries are you located in?,ACCOUNT
+B77-09888,Which countries does your service work in?,ACCOUNT
+B77-09897,How does a US resident go about acquiring a new card?,ACCOUNT
+B77-09913,Is it possible for a person who lives in the US to get a card?,ACCOUNT
+B77-09920,Can I get a card in the US?,ACCOUNT
+B77-09933,How do I sign up for a card if I'm in America?,ACCOUNT
+B77-09941,I would like to get your card in EU. Is that possible?,ACCOUNT
+B77-09947,what countries can i use my card in,ACCOUNT
+B77-09952,Are you available in my country?,ACCOUNT
+B77-09954,Are you only able to get a card if you're in the UK?,ACCOUNT
+B77-09956,How do I know which countries you provide service in?,ACCOUNT
+B77-09958,What countries have access to this service.,ACCOUNT
+B77-09959,"I live in America, but I would like a card.",ACCOUNT
+B77-09966,In which countries can I get a card?,ACCOUNT
+B77-09968,Can I have a card even if I am not living in the UK?,ACCOUNT
+B77-09976,"I live in the EU, can I get one of your cards?",ACCOUNT
+B77-09977,Can an American resident apply to get a card?,ACCOUNT
+B77-09986,"I need to get a card, but I live in the US.",ACCOUNT
+B77-09993,Is this card available to United States Residents?,ACCOUNT
+B77-09994,can I use it all over the world?,ACCOUNT
+B77-10003,Which countries are represented?,ACCOUNT
+OOSV-0001,set a warning for when my bank account starts running low,OUT_OF_SCOPE
+OOSV-0002,a show on broadway,OUT_OF_SCOPE
+OOSV-0003,who has the best record in the nfl,OUT_OF_SCOPE
+OOSV-0004,how do i find the area of a circle,OUT_OF_SCOPE
+OOSV-0005,how many onions do i have on hand,OUT_OF_SCOPE
+OOSV-0006,what is the name of the 13th president,OUT_OF_SCOPE
+OOSV-0007,show me recent activity in my backyard,OUT_OF_SCOPE
+OOSV-0008,how long will it take me to pay off my card if i pay an extra $50 a month over the minimum,OUT_OF_SCOPE
+OOSV-0009,does our bank have free notary,OUT_OF_SCOPE
+OOSV-0010,what were the top stories this week,OUT_OF_SCOPE
+OOSV-0011,can i mix antifreeze with water,OUT_OF_SCOPE
+OOSV-0012,are any earning reports due,OUT_OF_SCOPE
+OOSV-0013,show me the channel guide,OUT_OF_SCOPE
+OOSV-0014,is the pnc bank open,OUT_OF_SCOPE
+OOSV-0015,where does the power steering fluid go,OUT_OF_SCOPE
+OOSV-0016,when was the last time the president visited floridau,OUT_OF_SCOPE
+OOSV-0017,how can i keep my windshield from fogging up in winter,OUT_OF_SCOPE
+OOSV-0018,how do i compute the median of a set of numbers,OUT_OF_SCOPE
+OOSV-0019,what is happening with brexit right nowu,OUT_OF_SCOPE
+OOSV-0020,are there any new companies to look out for,OUT_OF_SCOPE
+OOSV-0021,can you tell me how to compute price per ounce,OUT_OF_SCOPE
+OOSV-0022,how to unclog a drain,OUT_OF_SCOPE
+OOSV-0023,am kind of busy now,OUT_OF_SCOPE
+OOSV-0024,what new reality shows are there for 2019,OUT_OF_SCOPE
+OOSV-0025,what is the purpose or benefit of a cash advance,OUT_OF_SCOPE
+OOSV-0026,how can i root an android phone,OUT_OF_SCOPE
+OOSV-0027,is android better than iphone,OUT_OF_SCOPE
+OOSV-0028,are androids expensive,OUT_OF_SCOPE
+OOSV-0029,how long does it take to become an architect,OUT_OF_SCOPE
+OOSV-0030,who are some famous living architects,OUT_OF_SCOPE
+OOSV-0031,find out for me as to why people get autism,OUT_OF_SCOPE
+OOSV-0032,is autism a genetic disease,OUT_OF_SCOPE
+OOSV-0033,is flu contagious,OUT_OF_SCOPE
+OOSV-0034,is it true that nicotine is harder to kick than heroin,OUT_OF_SCOPE
+OOSV-0035,please inform me on bad habits and overcoming them,OUT_OF_SCOPE
+OOSV-0036,are bad habits closely related with addictions,OUT_OF_SCOPE
+OOSV-0037,does hypnosis work to break bad habits,OUT_OF_SCOPE
+OOSV-0038,king of acid,OUT_OF_SCOPE
+OOSV-0039,suo2,OUT_OF_SCOPE
+OOSV-0040,what university in the united states offers the best biomedical engineering program,OUT_OF_SCOPE
+OOSV-0041,what's the definition of nuclear engineering,OUT_OF_SCOPE
+OOSV-0042,when was electrical engineering created,OUT_OF_SCOPE
+OOSV-0043,what is naval engineering,OUT_OF_SCOPE
+OOSV-0044,is it possible to survive in a black hole,OUT_OF_SCOPE
+OOSV-0045,where do black holes come from,OUT_OF_SCOPE
+OOSV-0046,what are black holes,OUT_OF_SCOPE
+OOSV-0047,what was the final vote count in the brexit referendum,OUT_OF_SCOPE
+OOSV-0048,can you tell me the latest georgia news,OUT_OF_SCOPE
+OOSV-0049,is the brexit finalized yet,OUT_OF_SCOPE
+OOSV-0050,the birds fly with there wings,OUT_OF_SCOPE
+OOSV-0051,how the birds fly,OUT_OF_SCOPE
+OOSV-0052,where does cannabis originate from,OUT_OF_SCOPE
+OOSV-0053,how are my cannabis stocks doing,OUT_OF_SCOPE
+OOSV-0054,is marijuana addictive,OUT_OF_SCOPE
+OOSV-0055,should i hit or stay at 17 in blackjack,OUT_OF_SCOPE
+OOSV-0056,what game has the best odds at a casino,OUT_OF_SCOPE
+OOSV-0057,what's the best opening gambit for a game of chess,OUT_OF_SCOPE
+OOSV-0058,what side in chess has the general advantage,OUT_OF_SCOPE
+OOSV-0059,how do i get better at go,OUT_OF_SCOPE
+OOSV-0060,how high does my sat score need to be to get into harvard,OUT_OF_SCOPE
+OOSV-0061,what'll an education at boulder state college run,OUT_OF_SCOPE
+OOSV-0062,what's the average gpa to get into yale,OUT_OF_SCOPE
+OOSV-0063,what act score is considered good,OUT_OF_SCOPE
+OOSV-0064,what cryptocurrency gained the most in 2018,OUT_OF_SCOPE
+OOSV-0065,what's the best crypto to buy in 2019,OUT_OF_SCOPE
+OOSV-0066,how is crypto legal,OUT_OF_SCOPE
+OOSV-0067,are there any cybersecurity jobs available in pittsburgh,OUT_OF_SCOPE
+OOSV-0068,how many firewalls should i have and what type,OUT_OF_SCOPE
+OOSV-0069,how can i breach a network,OUT_OF_SCOPE
+OOSV-0070,how does cybersecurity work,OUT_OF_SCOPE
+OOSV-0071,how many countries in the world are democracies,OUT_OF_SCOPE
+OOSV-0072,is the united states a democracy,OUT_OF_SCOPE
+OOSV-0073,which nations are not democratic,OUT_OF_SCOPE
+OOSV-0074,how does a democracy work,OUT_OF_SCOPE
+OOSV-0075,please get me my wheelchair,OUT_OF_SCOPE
+OOSV-0076,what's the best dog food to feed my puppy,OUT_OF_SCOPE
+OOSV-0077,how do you know when your dog is ill,OUT_OF_SCOPE
+OOSV-0078,what dog breed sold the most in 2018,OUT_OF_SCOPE
+OOSV-0079,how much food should i feed my cat,OUT_OF_SCOPE
+OOSV-0080,what does it mean if i dream of falling off a building,OUT_OF_SCOPE
+OOSV-0081,is it bad to not remember your dreams,OUT_OF_SCOPE
+OOSV-0082,why do we dream,OUT_OF_SCOPE
+OOSV-0083,"do ducks eat meat, vegetables, or both",OUT_OF_SCOPE
+OOSV-0084,what is the friendliest breed,OUT_OF_SCOPE
+OOSV-0085,what do geese eat,OUT_OF_SCOPE
+OOSV-0086,do ducks sleep,OUT_OF_SCOPE
+OOSV-0087,are over the ear headphones better than in ear headphones,OUT_OF_SCOPE
+OOSV-0088,what brand of earphones is the best reviewed of 2019,OUT_OF_SCOPE
+OOSV-0089,are white and brown eggs any different,OUT_OF_SCOPE
+OOSV-0090,where do eggs come from,OUT_OF_SCOPE
+OOSV-0091,how can i easily replace a string on my guitar,OUT_OF_SCOPE
+OOSV-0092,how do you learn how to play electric violin,OUT_OF_SCOPE
+OOSV-0093,can you give me the standard tuning notes,OUT_OF_SCOPE
+OOSV-0094,what is the cheapest electric guitar,OUT_OF_SCOPE
+OOSV-0095,you want to know about current time now,OUT_OF_SCOPE
+OOSV-0096,what does it mean to have equality,OUT_OF_SCOPE
+OOSV-0097,what site publishes the most fake news,OUT_OF_SCOPE
+OOSV-0098,can you tell me some fake news,OUT_OF_SCOPE
+OOSV-0099,is cnn really fake news,OUT_OF_SCOPE
+OOSV-0100,why is there fake news,OUT_OF_SCOPE
